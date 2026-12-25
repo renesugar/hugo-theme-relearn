@@ -8,6 +8,13 @@
     <language>art-x-pir</language>
     <atom:link href="https://renesugar.github.io/hugo-theme-relearn/pir/introduction/releasenotes/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Version 9</title>
+      <link>https://renesugar.github.io/hugo-theme-relearn/pir/introduction/releasenotes/9/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/introduction/releasenotes/9/index.html</guid>
+      <description>9.7.0 (2026-12-22) Change Change If yer ship has its own assets/css/format-print-variables.css t&#39; change th&#39; print variables, mark th&#39; values t&#39; keep on paper !important &#39;n yer print variant instead. Th&#39; file still works but issues a deprecat&#39;n warning.&#xA;Change If yer ship has its own assets/css/format-html.css or assets/css/format-print.css, move their rules into assets/css/custom.css, limited t&#39; an output format by @media print or :root[data-r-output-format=&#34;print&#34;]. Both files still work but issue a deprecat&#39;n warning.&#xA;Change If you’ve set search.adapter.identifier t&#39; orama-esm, set it t&#39; orama instead, which does th&#39; same. Th&#39; orama-esm adapter still works but issues a deprecat&#39;n warning.&#xA;Change If yer own variant sets --CODE-theme t&#39; neon, set it t&#39; unicorn-dark instead. T&#39; keep th&#39; old colors, copy assets/css/chroma-neon.css from th&#39; theme into yer site’s assets/css directory under a different name, like chroma-my-neon.css, an&#39; use that name &#39;n --CODE-theme. Th&#39; neon stylesheet still works but issues a deprecat&#39;n warning.</description>
+    </item>
+    <item>
       <title>Version 8</title>
       <link>https://renesugar.github.io/hugo-theme-relearn/pir/introduction/releasenotes/8/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>

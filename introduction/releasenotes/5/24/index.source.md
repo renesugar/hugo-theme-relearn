@@ -20,7 +20,7 @@ weight: -24
 
 - {{% badge style="change" %}}Change{{% /badge %}} The front matter option `menuTitle` is now deprecated in favor for Hugo's own `linkTitle`. You don't need to change anything as the old `menuTitle` option is still supported.
 
-- {{% badge style="change" %}}Change{{% /badge %}} The light themes have a bit more contrast for content text and headings. Also the syntaxhighlighting was changed to the more colorful MonokaiLight. This brings the syntaxhighlighting in sync with the corresponding dark theme variants, which are using Monokai. If you dislike this, you can create your own color variant file as [described here](configuration/branding/colors#modifying-variants).
+- {{% badge style="change" %}}Change{{% /badge %}} The light themes have a bit more contrast for content text and headings. Also the syntaxhighlighting was changed to the more colorful MonokaiLight. This brings the syntaxhighlighting in sync with the corresponding dark theme variants, which are using Monokai. If you dislike this, you can create your own color variant file as [described here](configuration/branding/variants#modifying-variants).
 
 ### New
 
@@ -30,7 +30,7 @@ weight: -24
 
   Please note that an image link will generate false negatives if the file resides in your `static` directory.
 
-- {{% badge style="new" %}}New{{% /badge %}} You now can configure additional options for every theme variant in your project configuration. This allows for optional [advanced functionality](configuration/branding/colors#theme-variant-advanced). You don't need to change anything as the old configuration options will still work (but may generate warnings now).
+- {{% badge style="new" %}}New{{% /badge %}} You now can configure additional options for every theme variant in your project configuration. This allows for optional [advanced functionality](configuration/branding/colors#parameters). You don't need to change anything as the old configuration options will still work (but may generate warnings now).
 
   The advanced functionality allows you to set an explicit name for a theme variant and now allows for multiple auto mode variants that adjust to the light/dark preference of your OS settings.
 

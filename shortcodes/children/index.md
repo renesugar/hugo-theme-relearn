@@ -1,15 +1,13 @@
 # Children
 
 > [!warning]
-> This shortcode is deprecated in favor of the new [`pages` shortcode](shortcodes/pages). See [migration instructions](#migration) below.
->
-> The examples on this page were removed.
+> This shortcode was removed in favor of the [`pages` shortcode](shortcodes/pages). See [migration instructions](#migration) below.
 
-The `children` shortcode lists child pages in various layouts.
+The `children` shortcode listed child pages in various layouts.
 
 ## Migration
 
-Each use of the `children` shortcode issues a warning during the build, naming the `pages` call that produces the same listing. The parameters translate as follows.
+The parameters translate as follows.
 
 | `children`                                  | `pages`                                           |
 |---------------------------------------------|---------------------------------------------------|
@@ -27,20 +25,14 @@ Each use of the `children` shortcode issues a warning during the build, naming t
 
 The listing written by the `pages` shortcode carries the CSS classes `pages pages-<display>` instead of `children children-type-<type>`. If you styled the listing in your own CSS, adapt your selectors.
 
-## Usage
-
-{{% multishortcode name="children" execute="false" %}}
-- sort: "title"
-{{% /multishortcode %}}
-
-### Parameters
+## Parameters
 
 | Name               | Default           | Notes       |
 |--------------------|-------------------|-------------|
 | **type**           | `tree`            | The layout used for the listing.<br><br>- `tree`: a nested, unordered list<br>- `list`: a non-nested list with titles resembling a heading style depending on the depth<br>- `flat`: a non-nested list with titles in standard text style<br>- `group`: much like tree, but grouped by the first letter of the title<br>- `card`: a card for each top-level children |
 | **breadcrumb**     | `false`           | When `true` shows the breadcrumb under each page in the list. |
 | **cardtemplate**   | `default`         | If `type=card`, the template to be used to display a card, see the [`pages` shortcode](shortcodes/pages#own-card-templates). |
-| **description**    | `false`           | When `true` shows a short text under each page in the list. When no description or summary exists for the page, the first 70 words of the content is taken - [read more info about summaries on gohugo.io](https://gohugo.io/content/summaries/). |
+| **description**    | `false`           | When `true` shows a short text under each page in the list. When no description or summary exists for the page, the beginning of the content is taken, as long as set by Hugo's `summaryLength` - [read more info about summaries on gohugo.io](https://gohugo.io/content/summaries/). |
 | **image**          | `true`            | For `type=card` decides whether to put an image on the card. |
 | **depth**          | `1`               | For `type=tree\|list\|flat` the depth of descendants to display. For example, if the value is `2`, the shortcode will display two levels of child pages. To get all descendants, set this value to a high number eg. `999`. |
 | **headingdepth**   | `2`               | For `type=group\|list` the starting depth of the heading. |

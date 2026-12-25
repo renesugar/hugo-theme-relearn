@@ -38,6 +38,49 @@ The theme can build menu trees from [the structure of your page files](authoring
 
 ---
 
+## Menu Effects
+
+### Marking the Displayed Entry
+
+Instead of merging the entry of the displayed page into the content, the menu can mark it with a rounded box and a bar in the primary color at its start. Add the `effect-menu-marked.css` [effect](configuration/branding/variants#using-effects) to the [imports](configuration/branding/variants#imports) of your variant.
+
+![The menu of the Relearn Light variant](effect-menu-default.png?width=300px&classes=inline)
+![The same menu with the marked entry effect](effect-menu-marked.png?width=300px&classes=inline)
+
+{{< multiconfig file=hugo section=params >}}
+themeVariant = [
+	{ identifier = 'relearn-light', imports = [ 'effect-menu-marked.css' ] }
+]
+{{< /multiconfig >}}
+
+### Expanders at the Start
+
+The [expanders](#expander-for-submenus) of submenus are shown at the end of their entries. To show them at the start instead, add the `effect-menu-expander-start.css` [effect](configuration/branding/variants#using-effects) to the [imports](configuration/branding/variants#imports) of your variant.
+
+![The menu of the Relearn Light variant](effect-menu-default.png?width=300px&classes=inline)
+![The same menu with the expanders at the start](effect-menu-expander-start.png?width=300px&classes=inline)
+
+{{< multiconfig file=hugo section=params >}}
+themeVariant = [
+	{ identifier = 'relearn-light', imports = [ 'effect-menu-expander-start.css' ] }
+]
+{{< /multiconfig >}}
+
+## Fading Under the Menu Header
+
+The menu is cut off where it scrolls under the menu header. To let it fade out there instead, set `--MENU-HEADER-FADE-height` to the height of the fade in [your own variant](configuration/branding/variants#import-and-change).
+
+![The scrolled menu of the Relearn Light variant](menu-header-default.png?width=300px&classes=inline)
+![The same menu fading under the menu header](menu-header-fade.png?width=300px&classes=inline)
+
+````css {title="assets/css/theme-my-branding.css"}
+@import "theme-relearn-light.css";
+
+:root {
+  --MENU-HEADER-FADE-height: 2rem;
+}
+````
+
 ## Expand State of Submenus
 
 {{% badge style="option" %}}Option{{% /badge %}} {{% badge style="frontmatter" %}}Front Matter{{% /badge %}} You can change how submenus appear with `alwaysopen`.
@@ -272,7 +315,7 @@ If you don't set these options in your project configuration, the theme defaults
 - `sidebarfootermenus`:
   - a divider to separate from the `sidebarmenus` if any of the following is configured
   - the language switcher if multilingual is [configured](configuration/sitemanagement/multilingual#turn-off-language-switching)
-  - the variant switcher if multiple variants are [configured](configuration/branding/colors/#multiple-variants)
+  - the variant switcher if multiple variants are [configured](configuration/branding/colors/#changing-the-variant)
   - the history clearer if you [configured](configuration/sidebar/headerfooter#history) to mark visited pages
 
 This comes down to the following pseudo default configuration.
@@ -335,11 +378,11 @@ The custom menu allows you to define arbitrary HTML snippets wrapped inside of a
 | **type**              | _&lt;empty&gt;_ | `custom`, required |
 | **identifier**        | _&lt;empty&gt;_ | Optional with no special meaning besides for error messages |
 | **main**              | `false`         | Whether to add additional spacing and larger text to the menu |
-| **elements**          | _&lt;empty&gt;_ | The list of snippets, contained in `layouts/partials/sidebar/element`, to be displayed. See below.
+| **elements**          | _&lt;empty&gt;_ | The list of snippets, contained in `layouts/_partials/sidebar/element`, to be displayed. See below.
 
 ### Custom Element
 
-An HTML element snippet of a custom menu has its own parameter. Self-defined snippets have further parameters that are passed to your snippet partial when called. Your snippets must be stored in `layouts/partials/sidebar/element` and the name of the snippet partial needs to be `<TYPE>.html` where `<TYPE>` is the type of the element.
+An HTML element snippet of a custom menu has its own parameter. Self-defined snippets have further parameters that are passed to your snippet partial when called. Your snippets must be stored in `layouts/_partials/sidebar/element` and the name of the snippet partial needs to be `<TYPE>.html` where `<TYPE>` is the type of the element.
 
 Your snippet receives
 
@@ -402,14 +445,19 @@ Directory structure:
 ````tree
 - content | folder
   - log | folder
-    - first-day.md | fa-fw fab fa-markdown | secondary
-    - second-day.md | fa-fw fab fa-markdown | secondary
+    - first-day | folder
+      - _index.md | fa-fw fab fa-markdown | secondary
+    - second-day | folder
+      - index.md | fa-fw fab fa-markdown | secondary
     - third-day.md | fa-fw fab fa-markdown | secondary
     - _index.md | fa-fw fab fa-markdown | secondary
   - ship | folder
-    - cargo.md | fa-fw fab fa-markdown | secondary
-    - midst.md | fa-fw fab fa-markdown | secondary
-    - upper.md | fa-fw fab fa-markdown | secondary
+    - cargo | folder
+      - index.md | fa-fw fab fa-markdown | secondary
+    - midst | folder
+      - _index.md | fa-fw fab fa-markdown | secondary
+    - upper | folder
+      - _index.md | fa-fw fab fa-markdown | secondary
     - _index.md | fa-fw fab fa-markdown | secondary
   - _index.md | fa-fw fab fa-markdown | secondary
 ````
@@ -447,8 +495,10 @@ Assume the following structure
 ````tree
 - content | folder
   - log | folder
-    - first-day.md | fa-fw fab fa-markdown | secondary
-    - second-day.md | fa-fw fab fa-markdown | secondary
+    - first-day | folder
+      - _index.md | fa-fw fab fa-markdown | secondary
+    - second-day | folder
+      - index.md | fa-fw fab fa-markdown | secondary
     - third-day.md | fa-fw fab fa-markdown | secondary
     - _index.md | fa-fw fab fa-markdown | secondary
   - burning-sail-incident.md | fa-fw fab fa-markdown | secondary
@@ -499,6 +549,6 @@ Sometimes you want to hide pages from the page menu but instead want to show the
 
     The child page can be any type of content.
 
-    {{< multiconfig fm=true file="content/more/credits/_index.en.md" >}}
+    {{< multiconfig fm=true file="content/more/credits/index.en.md" >}}
     title = 'Credits'
     {{< /multiconfig >}}

@@ -7,7 +7,7 @@ Here's how to start your new website. If you're new to Hugo, we recommend learni
 
 ## Install Hugo
 
-Download and install Hugo {{% badge style="hugo" %}}0.166.0{{% /badge %}} or newer for your operating system [following the instructions](https://gohugo.io/installation/).
+Download and install Hugo {{% badge style="hugo" %}}0.170.0{{% /badge %}} or newer for your operating system [following the instructions](https://gohugo.io/installation/).
 
 The _standard_ edition of Hugo is sufficient but you can also use the _extended_ edition.
 
@@ -77,6 +77,14 @@ Then add this **at the bottom** of your project configuration
     path = 'github.com/McShelby/hugo-theme-relearn'
 {{< /multiconfig >}}
 
+## Configure Hugo
+
+Some features of the theme rely on Hugo's own settings. Add these to your project configuration. The [options reference](configuration/reference#annotated-hugo-configuration) explains what each one is for.
+
+{{< multiconfig file=hugo >}}
+{{% include "content/configuration/reference/recommended.yaml" %}}
+{{< /multiconfig >}}
+
 ## Create Content
 
 ### Your Home Page
@@ -111,7 +119,7 @@ hugo new log/second-day/index.md
 hugo new log/third-day.md
 ````
 
-Hugo treats these files differently based on their file names. Learn more in [Hugo's guide](https://gohugo.io/content-management/).
+Hugo treats these files differently based on their file names. See [Hugo's guide for page bundles](https://gohugo.io/content-management/page-bundles/) to learn when to use which.
 
 Feel free to edit these files. Change the `title`, add a `weight` if you want, and write your content.
 
@@ -144,6 +152,8 @@ You can upload this directory to any web server, or use one of [Hugo's many othe
 ## Next Steps
 
 Your site is now fully functional.
+
+Like what you see? Spread the love with a [★ on GitHub](https://github.com/McShelby/hugo-theme-relearn) and make a maintainer smile.
 
 You can continue [configuring your site](configuration) to your needs.
 

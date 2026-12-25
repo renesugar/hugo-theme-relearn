@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0">
-    <meta name="generator" content="Hugo 0.169.0">
-    <meta name="generator" content="Relearn 9.4.0+60660b10db4d07d4aa623c25a10d91fdefd5039e">
+    <meta name="generator" content="Hugo 0.173.1">
+    <meta name="generator" content="Relearn 9.7.1+581388e9dce9f4989f001664424d024c9877e149">
     <meta name="description" content="Configure search and the search form">
     <meta name="author" content="Sören Weber">
     <meta name="twitter:card" content="summary_large_image">
@@ -16,118 +16,56 @@
     <meta property="og:title" content="Search :: Hugo Relearn Theme">
     <meta property="og:description" content="Configure search and the search form">
     <meta property="og:locale" content="en">
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="article">
+    <meta property="article:section" content="Configuration">
     <meta property="og:image" content="https://renesugar.github.io/hugo-theme-relearn/images/hero.png">
     <meta itemprop="name" content="Search :: Hugo Relearn Theme">
     <meta itemprop="description" content="Configure search and the search form">
-    <meta itemprop="wordCount" content="1195">
+    <meta itemprop="wordCount" content="1979">
     <meta itemprop="image" content="https://renesugar.github.io/hugo-theme-relearn/images/hero.png">
-    <meta itemprop="keywords" content="Howto,Search.adapter.params.additionalContentLanguage,Search.disable,Search.index.disable,Search.index.json,Search.index.URL,Search.page.disable,Search.page.outputs,Search.page.URL">
+    <meta itemprop="keywords" content="Howto,Search.exclude,Search.adapter.identifier,Search.adapter.params.additionalContentLanguage,Search.disable,Search.index.disable,Search.index.json,Search.index.template,Search.index.URL,Search.page.disable,Search.page.outputs,Search.page.type,Search.page.URL">
     <title>Search :: Hugo Relearn Theme</title>
     <link href="https://renesugar.github.io/hugo-theme-relearn/configuration/sidebar/search/index.html" rel="alternate" hreflang="x-default">
     <link href="https://renesugar.github.io/hugo-theme-relearn/configuration/sidebar/search/index.html" rel="alternate" hreflang="en">
     <link href="https://renesugar.github.io/hugo-theme-relearn/pir/configuration/sidebar/search/index.html" rel="alternate" hreflang="art-x-pir">
     <link href="https://renesugar.github.io/hugo-theme-relearn/configuration/sidebar/search/index.html" rel="canonical" type="text/html" title="Search :: Hugo Relearn Theme">
-    <link href="/hugo-theme-relearn/configuration/sidebar/search/index.xml" rel="alternate" type="application/rss&#43;xml" title="Search :: Hugo Relearn Theme">
     <link href="/hugo-theme-relearn/configuration/sidebar/search/index.md" rel="alternate" type="text/markdown" title="Search :: Hugo Relearn Theme">
     <link href="/hugo-theme-relearn/configuration/sidebar/search/index.source.md" rel="alternate" type="text/markdown" title="Search :: Hugo Relearn Theme">
     <link href="/hugo-theme-relearn/images/logo.d2952b3b403590be64a7c6c1d73fd7d15a09e0fad6b532e5a2f23d990c5503df.svg" rel="icon" type="image/svg&#43;xml">
-    <link href="/hugo-theme-relearn/css/auto-complete/auto-complete.min.19b8eb7faa53e727a407aa2d781e21185a35cfc9330628acc11df190f919f003.css" rel="stylesheet">
-    <script src="/hugo-theme-relearn/js/auto-complete/auto-complete.min.ee095762d0ba22fe9c154ccbc9a1d92d5eae5ebaf7cedfbc9b9991710d739d05.js" defer></script>
-    <script src="/hugo-theme-relearn/js/search-lunr.min.9897ffe790e716e8b90e4a9e200dce63c2603e69a9eec9bbdce6a483811ea180.js" defer></script>
-    <script src="/hugo-theme-relearn/js/search.min.16df8a62de98ec971a89bf9800aba511c304c52d2f44cc46a14563d9987bd1ff.js" defer></script>
-    <script type="application/json" id="R-search-config">{
-      "indexFile": "searchindex.en.min.023cbe2cb53376224e68ec3dd99ecfe21dbbd01b0e0132a48e1b3a474c2345e3.js"
-    }</script>
-    <script src="/hugo-theme-relearn/js/lunr/lunr.min.75e90b6cec204a54a07060b42ec82f3816430c63ffd689d1e9771f469dc493dd.js" defer></script>
-    <script src="/hugo-theme-relearn/js/lunr/lunr.stemmer.support.min.5ff7b6bd53462911fc1311c09f654085b748338aced249e719c0b16fda0b90fb.js" defer></script>
-    <script src="/hugo-theme-relearn/js/lunr/lunr.multi.min.ffaee7f1e07179595fe8a4b7c469761f90999470e1f04dcb0a94dc2c1cb44f9c.js" defer></script>
-    <script src="/hugo-theme-relearn/js/lunr/lunr.en.min.94d0a7cb1f111200e2f5be9dc32699cf266aaa29011e414bdcd36a18ea0fd5ee.js" defer></script>
-    <script type="application/json" id="R-search-lunr-config">{
-      "contentLangs": [
-        "en"
-      ]
+    <link href="/hugo-theme-relearn/css/theme-search.min.19b8eb7faa53e727a407aa2d781e21185a35cfc9330628acc11df190f919f003.css" rel="stylesheet">
+    <script data-src="/hugo-theme-relearn/js/theme-search.108224f41e32df4b2412dbabd60d6bd8.min.776a8395bba5291d69672a8ca27b5a5148af51e0e05ab79c1919c1509d6f1c29.js" data-home="/hugo-theme-relearn/" data-language-name="en" data-rel-base-path="../../.." data-rel-base-uri="../../../.." id="R-search-page-config"></script>
+    <script type="application/json" id="R-search-site-config">{
+      "indexFile": "searchindex.en.min.d1ab5495f5a7f7298c51c3ff3659c4a1e2557f9668650d2f8ca3d0b36855c2dd.js"
     }</script>
     <link href="/hugo-theme-relearn/fonts/fontawesome/css/all.min.e0b69df26e19596d4b81bf7eb0c54b6047e7221ec18d5d4d40c11eefd3ef8a4b.css" rel="stylesheet" media="print" class="R-async-style"><noscript><link href="/hugo-theme-relearn/fonts/fontawesome/css/all.min.e0b69df26e19596d4b81bf7eb0c54b6047e7221ec18d5d4d40c11eefd3ef8a4b.css" rel="stylesheet"></noscript>
-    <link href="/hugo-theme-relearn/css/theme.min.ff97b33a21f48eb09b1dfce95a985c0de86ce0539a9661ed3492670a309263ba.css" rel="stylesheet">
-    <link href="/hugo-theme-relearn/css/format-print.min.e09634bd5bd92e47c874763bedf00a2c0dc5a11d5e5b818e2c01d474dc402872.css" rel="stylesheet" id="R-format-style">
-    <script type="application/json" id="R-theme-config">{
-      "disableInlineCopyToClipboard": true,
-      "enableBlockCodeWrap": true,
-      "path": "/configuration/sidebar/search/index.html",
-      "relBasePath": "../../..",
-      "relBaseUri": "../../../..",
-      "themevariants": [
-        "relearn-auto",
-        "relearn-dark",
-        "relearn-light",
-        "zen-auto",
-        "zen-dark",
-        "zen-light",
-        "contrast-auto",
-        "contrast-dark",
-        "contrast-light",
-        "tome-auto",
-        "tome-dark",
-        "tome-light",
-        "retro-auto",
-        "neon",
-        "learn",
-        "blue",
-        "green",
-        "red"
-      ],
-      "translations": {
-        "Browser_unsupported_feature": "This browser doesn't support this feature",
-        "Change_sorting": "Change sorting",
-        "Close_graph": "Close enlarged graph",
-        "Copied_to_clipboard": "Text copied to clipboard!",
-        "Copy_to_clipboard": "Copy text to clipboard",
-        "Deleted_text_end": "End of deleted text",
-        "Deleted_text_start": "Start of deleted text",
-        "Enlarge_graph": "Enlarge graph",
-        "History_cleared": "History cleared",
-        "Inserted_text_end": "End of inserted text",
-        "Inserted_text_start": "Start of inserted text",
-        "Link_copied_to_clipboard": "Link copied to clipboard!",
-        "N_matches_on_page": "{1} matches for \"{0}\" on this page",
-        "N_results_found": "{1} results found for \"{0}\"",
-        "No_results_found": "No results found for \"{0}\"",
-        "Reset_sorting": "Reset sorting",
-        "Reset_view": "Reset view",
-        "Sort_key_ascending": "sorted at position {0}, ascending",
-        "Sort_key_descending": "sorted at position {0}, descending",
-        "Sortable_columns": "Column headers with buttons are sortable.",
-        "Sorted_by_ascending": "Sorted by \"{0}\", ascending",
-        "Sorted_by_descending": "Sorted by \"{0}\", descending",
-        "Sorting_reset": "Sorting reset!",
-        "Unsorted_by": "No longer sorted by \"{0}\"",
-        "View_reset": "View reset!"
-      }
-    }</script>
-    <script src="/hugo-theme-relearn/js/theme-head.min.297e164d1356ea6a8496ff47882ce6a24e781180d66683222d3e523246cd4b38.js"></script>
+    <link href="/hugo-theme-relearn/css/theme.min.d7cb337b232594627de9de2a65b53c9c6fb788443e20e8fda1c66aaebd353319.css" rel="stylesheet">
+    <link href="/hugo-theme-relearn/css/format-print.min.dada0fbc02adeacf174e4d05ec710902ad3a42f9c7dc6e9571ce568b5c23a175.css" rel="stylesheet" id="R-format-style">
+    <script src="/hugo-theme-relearn/js/theme-boot.6207b21f5e1c8729750cb1a363d3c675.min.5ab244b75fee372c82823eac85b53916274763779b3497e525b0e5b647046281.js"></script>
     <style>
        
       #R-body img.bg-white {
         background-color: white;
       }
        
-      :root[data-r-theme-variant^='tome-'] .github-buttons {
-        filter: sepia(0.6) brightness(0.95);
+      #R-footer > .github-badges {
+        margin-bottom: 0.625rem;
+      }
+      .github-badges .badge {
+        font-size: 0.65625rem;
       }
     </style>
   </head>
   <body class="mobile-support print" data-origin="/hugo-theme-relearn/configuration/sidebar/search/index.html">
-    <a id="R-skip-link" href="#R-body-inner">Skip to main content</a>
+    <a id="R-skiplink" href="#R-main">Skip to main content</a>
     <div id="R-body" class="default-animation">
       <div id="R-body-overlay"></div>
       <header id="R-topbar" class="default-animation">
         <a id="R-logo" class="R-default layout-sidebar-row" href="/hugo-theme-relearn/index.html">
-          <span class="logo-image default-animation" data-r-logo-variant="blue contrast-dark contrast-light green learn red relearn-dark relearn-light tome-dark tome-light zen-dark zen-light">
-<svg aria-hidden="true" class="bg-white border inlinecontent lazy rounded figure-image" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64.044 64.044" fill="currentColor"><style>svg:root{color:#000}@media (prefers-color-scheme:dark){svg:root{color:#fff}}</style><path d="M46.103 136.34c-.642-.394-1.222-2.242-1.98-2.358-.76-.117-1.353.506-1.618 1.519-.266 1.012-.446 4.188.173 5.538.213.435.482.787 1.03.845.547.057.967-.504 1.45-1.027.482-.523.437-.9 1.142-.612.705.289 1.051.4 1.586 1.229.535.828 1.085 4.043.868 5.598-.241 1.458-.531 2.8-.59 4.088.26.075.517.148.772.217 2.68.724 5.373 1.037 7.873.02.001-.028.01-.105.008-.11-.048-.165-.18-.41-.36-.698-.18-.29-.414-.645-.586-1.114a3.212 3.212 0 0 1-.125-1.735c.056-.21.153-.342.249-.475 1.237-1.193 2.932-1.373 4.244-1.384.557-.004 1.389.016 2.198.255.809.239 1.706.724 2.068 1.843.187.578.114 1.17-.043 1.623-.153.438-.369.783-.545 1.091-.178.31-.329.6-.401.821-.007.02-.003.071-.005.094 2.256 1.008 4.716.91 7.189.398.55-.114 1.11-.247 1.673-.377.344-1.085.678-2.145.852-3.208.124-.752.158-2.311-.078-3.538-.118-.613-.306-1.15-.52-1.489-.221-.349-.413-.501-.747-.538-.243-.027-.51.013-.796.098-.67.223-1.33.606-1.966.76l-.008.002-.109.032c-.556.152-1.233.158-1.797-.36-.556-.51-.89-1.367-1.117-2.596-.283-1.528-.075-3.279.89-4.518l.071-.09h.07c.65-.71 1.485-.802 2.16-.599.706.213 1.333.629 1.772.84.736.354 1.185.319 1.475.171.291-.148.5-.439.668-.955.332-1.017.301-2.819.022-4.106-.148-.684-.13-1.292-.13-1.883-1.558-.463-3.067-.982-4.574-1.208-1.128-.169-2.263-.173-3.298.164-.13.046-.256.095-.38.15-.373.164-.633.342-.805.52-.077.098-.081.105-.087.21-.004.068.031.289.13.571.1.282.256.634.467 1.03.279.524.448 1.063.431 1.618a2.12 2.12 0 0 1-.499 1.309 1.757 1.757 0 0 1-.62.51h-.002c-.515.291-1.107.404-1.723.464-.86.083-1.787.026-2.598-.097-.806-.123-1.47-.28-1.948-.555-.444-.256-.79-.547-1.037-.925a2.273 2.273 0 0 1-.356-1.301c.029-.837.403-1.437.625-1.897.111-.23.191-.433.236-.583.045-.15.044-.25.046-.24-.005-.029-.127-.355-1.015-.741-1.138-.495-2.322-.673-3.533-.668h-.015a9.711 9.711 0 0 0-.521.016h-.002c-1.163.057-2.35.308-3.541.569.383 1.531.79 2.753.818 4.502-.096 1.297.158 2.114-1.03 2.935-.85.588-1.508.729-2.15.335" transform="translate(-40.698 -95.175)"/><path d="M61.472 101.34v.002c-.3-.003-.603.01-.894.04-.544.055-1.39.165-1.778.306-1.238.364.13 2.344.41 2.913.28.569.285 2.03.14 2.134-.144.103-.375.261-.934.345-.56.084.03-.037-1.589.086-1.62.122-5.506.29-8.265.248-.022.26-.036.521-.097.808-.309 1.442-.63 3.163-.494 4.074.071.473.168.65.414.8.23.14.737.235 1.62-.004.834-.227 1.3-.442 1.887-.456.595-.016 1.555.472 1.965.717.411.245-.03-.008.002 0s.128.05.176.102c.049.053-.276-.523.104.199.379.721.72 3.256.002 4.68-.46.913-1.01 1.49-1.64 1.711-.63.22-1.229.067-1.734-.135-.881-.353-1.584-.7-2.205-.647-1.199 1.94-1.186 4.17-.6 6.602.097.397.212.814.327 1.23 2.68-.556 5.542-1.016 8.337.132 1.064.437 1.73 1.015 1.902 1.857.169.831-.193 1.508-.438 1.986-.122.238-.23.46-.307.642-.07.164-.096.28-.104.324.069.429.309.723.686.945.385.227.89.355 1.35.423.723.104 1.567.152 2.287.086.693-.064 1.032-.338 1.241-.544a2.447 2.447 0 0 0 .303-.437.175.175 0 0 0 .013-.035c-.004-.066-.037-.246-.195-.527-.46-.816-.87-1.595-.817-2.51.028-.476.218-.938.529-1.288.304-.343.698-.586 1.186-.79 1.442-.606 2.96-.609 4.372-.409 1.525.216 2.963.679 4.378 1.083.226-2.09.784-3.9.592-5.77-.058-.565-.287-1.333-.598-1.827-.32-.508-.59-.717-1.036-.642-.648.11-1.472.935-2.707 1.078-.791.092-1.494-.267-1.95-.86-.45-.583-.678-1.335-.78-2.101-.202-1.525.031-3.229.89-4.27.615-.747 1.45-.887 2.15-.74.687.145 1.307.492 1.857.745v-.002c.546.252 1.033.388 1.281.344a.547.547 0 0 0 .353-.188c.113-.124.242-.35.384-.75.604-1.712.206-3.68-.303-5.654-.667.145-1.336.293-2.018.413-1.341.236-2.73.392-4.136.273-.656-.055-1.695-.085-2.58-.476-.442-.195-.903-.514-1.157-1.093-.259-.591-.205-1.313.08-2.014.223-.64 1.082-2.178.692-2.585-.391-.407-1.651-.56-2.554-.571z" transform="translate(-40.698 -95.175)"/><path d="M83.128 98.116c-.484 1.875-1.057 3.757-2.486 5.033-.638.57-1.13.666-1.483.548-.401-.134-.715-.506-1.058-.973-.338-.461-.655-.97-1.076-1.332-.192-.165-.404-.315-.683-.38-.279-.066-.599-.02-.9.102-.489.196-.89.58-1.28 1.047a6.1 6.1 0 0 0-.985 1.632c-.234.591-.356 1.174-.277 1.713.072.487.392.977.905 1.185.463.187.926.156 1.36.154.433 0 .843.01 1.242.147.55.189.79.736.822 1.368.034.66-.145 1.412-.393 1.988l-.008.021c-.74 1.705-1.946 2.893-3.004 4.349l-.664.915.979.099c.924.092 1.788.26 2.468.675.46.281 1.806 1.205 2.794 2.222.497.513.888 1.031 1.047 1.502.078.231.095.422.05.6a.93.93 0 0 1-.345.474c-.301.223-.606.395-.864.532l-.354.186c-.107.058-.189.087-.345.228a.637.637 0 0 1 .062-.045l-.064.041-.209.236-.103.343s.003.126.007.152c.003.017.003.007.004.015v.002c.016.195.061.307.133.476a4.1 4.1 0 0 0 .32.596 5.7 5.7 0 0 0 2.8 2.258c.284.108.908.321 1.548.36.33.02.59.015.912-.13h.002c.08-.037.228-.095.382-.281.153-.186.19-.355.212-.445l.019-.075.003-.078c.023-.585-.037-1.296.072-1.899.153-.657.435-.956 1.009-.909 2.771.239 4.74 1.955 6.693 3.83l.742.714.279-1.155c.55-2.29 1.093-4.464 2.928-5.977.692-.57 1.184-.642 1.527-.509.39.151.676.536.996.995.319.458.605.926 1.07 1.212.194.119.464.232.784.209.32-.024.638-.163.988-.384 1.022-.645 1.778-1.756 2.086-2.942.136-.522.102-.991-.046-1.301-.158-.334-.433-.553-.754-.707-.653-.314-1.468-.373-2.094-.486-.825-.15-1.22-.475-1.345-.878-.13-.417 0-.953.335-1.61.6-1.173 1.887-2.602 3.13-3.911l.498-.526-.449-.432c-1.545-1.49-3.163-3.01-5.252-3.715h-.002c-.473-.16-1.097-.413-1.73-.424h-.003c-.311-.004-.596.04-.883.24v.002c-.22.155-.483.537-.583.937l-.008.036-.006.038c-.116.773-.06 1.467-.217 1.995-.063.212-.198.418-.359.507-.202.111-.492.153-.976.072-.582-.097-1.978-.69-3.021-1.503-.523-.407-.934-.85-1.117-1.3a1.153 1.153 0 0 1-.083-.63c.03-.184.1-.477.308-.593.21-.116.941-.32 1.377-.642h.002c.192-.141.403-.367.518-.64.114-.275.127-.526.123-.774-.006-.142-.036-.192-.08-.3a8.417 8.417 0 0 0-3-3.027c-1.226-.725-2.585-1.135-3.927-1.539-.434-.12-.844-.111-1.02.466zm.912.947c1.186.364 2.357.718 3.345 1.303 1.035.612 1.864 1.488 2.507 2.528-.514.263-1.095.5-1.44.79-.345.29-.729.914-.815 1.434-.084.509 0 .968.155 1.347.301.74.85 1.276 1.44 1.735 1.18.92 2.554 1.545 3.47 1.698.604.1 1.186.088 1.739-.216.594-.327.935-.911 1.088-1.427.264-.884.193-1.664.262-2.17h.1c.3.006.926.206 1.417.371 1.646.554 3.044 1.773 4.431 3.089-1.102 1.174-2.222 2.423-2.888 3.73-.42.823-.73 1.789-.453 2.687.283.913 1.1 1.415 2.138 1.603.691.126 1.472.226 1.84.403.19.091.258.182.278.223.03.064.058.075-.023.387-.21.804-.761 1.598-1.413 2.01-.247.155-.365.183-.407.187-.042.003-.061.002-.172-.066-.144-.088-.455-.473-.772-.929-.317-.454-.714-1.07-1.452-1.356-.783-.304-1.776-.022-2.713.75-1.942 1.6-2.626 3.764-3.146 5.8-1.802-1.676-3.772-3.138-6.589-3.517h-.002c-.346-.095-1.013-.031-1.293.143-.735.501-1.005 1.132-1.168 2.007-.125.69-.082 1.216-.074 1.659-.055.006-.046.01-.104.006-.42-.026-1.035-.215-1.244-.295-.947-.361-1.774-1.006-2.314-1.857-.054-.085-.072-.132-.109-.2l.027-.016c.284-.15.656-.36 1.045-.648.44-.327.789-.798.93-1.35a2.4 2.4 0 0 0-.068-1.379c-.254-.751-.753-1.353-1.295-1.911-1.09-1.124-2.452-2.049-2.99-2.378-.609-.372-1.303-.44-1.981-.56.875-1.094 1.878-2.251 2.596-3.921.294-.823.543-1.907.513-2.658-.049-.97-.489-2.013-1.52-2.367-.579-.2-1.131-.204-1.58-.203-.45.002-.786-.006-.97-.08h-.002c-.264-.107-.236-.108-.268-.33-.025-.17.021-.553.183-.962a4.67 4.67 0 0 1 .725-1.192c.29-.348.617-.59.705-.626.142-.057.176-.05.22-.04.045.011.127.052.263.17.235.201.56.671.92 1.161.354.484.791 1.08 1.543 1.33.8.267 1.784-.052 2.671-.846 1.594-1.424 2.235-3.317 2.714-5.051zm11.705 7.023c-.02.014.042-.002.042 0l-.008.035c.05-.2-.028-.04-.034-.035zM79.472 122.45a.198.198 0 0 1 .005.023v.014c-.002-.01-.003-.03-.005-.037zm-.29.732-.006.01-.044.027c.016-.01.033-.024.05-.036z" transform="translate(-40.698 -95.175)"/><path d="M76.694 128.845c-.85-.012-1.668.253-2.434.67-.01.592-.015 1.17.109 1.772.323 1.573.422 3.553-.07 5.147-.247.804-.684 1.535-1.347 1.891-.663.356-1.467.296-2.362-.159-.522-.266-1.059-.62-1.487-.757-.223-.072-.392-.096-.522-.069-.13.027-.232.094-.362.27-.53.719-.681 1.823-.497 2.876.177 1.012.418 1.438.543 1.56.143.137.26.154.604.055.548-.158 1.523-.857 2.573-.972l.02-.002.5.058c.686.081 1.247.562 1.622 1.19.372.62.591 1.37.73 2.136.279 1.532.25 3.16.083 4.232-.14.91-.394 1.72-.632 2.53 1.719-.385 3.485-.692 5.307-.36 1.174.214 2.749.574 3.762 1.977l.088.122.046.159c.162.551.16 1.114.024 1.578-.13.45-.348.772-.533 1.023-.181.246-.336.444-.437.606-.102.16-.141.275-.145.336-.01.17 0 .197.07.315.057.1.186.242.39.366.408.246 1.106.414 1.843.45a7.842 7.842 0 0 0 2.174-.21 4.28 4.28 0 0 0 .822-.296c.218-.106.385-.242.377-.233l.029-.031c.025-.035.05-.072.05-.068 0-.004 0-.017-.003-.05a2.733 2.733 0 0 0-.21-.579c-.26-.548-.839-1.333-.822-2.46.01-.657.27-1.21.598-1.576.32-.357.696-.575 1.074-.736.759-.323 1.57-.418 2.054-.458 1.653-.136 3.252.296 4.755.765.457.142.905.29 1.352.434.325-2.258.902-4.247.598-6.217-.071-.46-.25-1.169-.486-1.684-.238-.518-.495-.762-.675-.779-.351-.032-.716.14-1.174.418-.457.277-1.005.665-1.695.742-.745.082-1.406-.291-1.84-.908-.428-.608-.653-1.394-.754-2.196-.203-1.596.016-3.377.794-4.493.568-.813 1.358-.984 2.024-.835.65.146 1.243.51 1.769.779.524.267.99.413 1.237.365a.527.527 0 0 0 .346-.2c.11-.132.235-.373.37-.798.612-1.918.27-3.894-.246-6.054-2.815-.851-5.49-1.534-8.089-.267a.727.727 0 0 0-.223.148c-.024.028-.018.021-.026.056.001-.003-.01.178.07.44.162.522.611 1.29.911 1.978l.004.009.029.063.024.084V133c.162.635.016 1.297-.274 1.727-.272.404-.618.636-.952.81-.675.353-1.399.484-1.724.533a5.888 5.888 0 0 1-3.973-.795c-.512-.311-.876-.594-1.133-1.02-.282-.466-.318-1.084-.172-1.557.252-.814.715-1.266.971-1.89a.663.663 0 0 0 .047-.14c.001-.013 0-.006-.007-.037a.761.761 0 0 0-.184-.268c-.264-.267-.865-.595-1.54-.826-1.356-.462-3.07-.659-3.583-.686-.062-.002-.121-.006-.178-.006z" transform="translate(-40.698 -95.175)"/></svg>
+          <span class="logo-image default-animation" data-r-logo-variant="blue book-dark book-light contrast-dark contrast-light green learn pastel-autumn pastel-christmas pastel-easter pastel-halloween pastel-midsummer pastel-spring pastel-summer pastel-winter poesie-autumn poesie-christmas poesie-easter poesie-halloween poesie-midsummer poesie-spring poesie-summer poesie-winter powder red relearn-dark relearn-light tome-dark tome-dark-winter tome-light tome-light-winter unicorn-dark unicorn-light zen-dark zen-light" data-r-logo-print>
+<svg aria-hidden="true" class="inlinecontent lazy rounded figure-image" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64.044 64.044" fill="currentColor"><style>svg:root{color:#000}@media (prefers-color-scheme:dark){svg:root{color:#fff}}</style><path d="M46.103 136.34c-.642-.394-1.222-2.242-1.98-2.358-.76-.117-1.353.506-1.618 1.519-.266 1.012-.446 4.188.173 5.538.213.435.482.787 1.03.845.547.057.967-.504 1.45-1.027.482-.523.437-.9 1.142-.612.705.289 1.051.4 1.586 1.229.535.828 1.085 4.043.868 5.598-.241 1.458-.531 2.8-.59 4.088.26.075.517.148.772.217 2.68.724 5.373 1.037 7.873.02.001-.028.01-.105.008-.11-.048-.165-.18-.41-.36-.698-.18-.29-.414-.645-.586-1.114a3.212 3.212 0 0 1-.125-1.735c.056-.21.153-.342.249-.475 1.237-1.193 2.932-1.373 4.244-1.384.557-.004 1.389.016 2.198.255.809.239 1.706.724 2.068 1.843.187.578.114 1.17-.043 1.623-.153.438-.369.783-.545 1.091-.178.31-.329.6-.401.821-.007.02-.003.071-.005.094 2.256 1.008 4.716.91 7.189.398.55-.114 1.11-.247 1.673-.377.344-1.085.678-2.145.852-3.208.124-.752.158-2.311-.078-3.538-.118-.613-.306-1.15-.52-1.489-.221-.349-.413-.501-.747-.538-.243-.027-.51.013-.796.098-.67.223-1.33.606-1.966.76l-.008.002-.109.032c-.556.152-1.233.158-1.797-.36-.556-.51-.89-1.367-1.117-2.596-.283-1.528-.075-3.279.89-4.518l.071-.09h.07c.65-.71 1.485-.802 2.16-.599.706.213 1.333.629 1.772.84.736.354 1.185.319 1.475.171.291-.148.5-.439.668-.955.332-1.017.301-2.819.022-4.106-.148-.684-.13-1.292-.13-1.883-1.558-.463-3.067-.982-4.574-1.208-1.128-.169-2.263-.173-3.298.164-.13.046-.256.095-.38.15-.373.164-.633.342-.805.52-.077.098-.081.105-.087.21-.004.068.031.289.13.571.1.282.256.634.467 1.03.279.524.448 1.063.431 1.618a2.12 2.12 0 0 1-.499 1.309 1.757 1.757 0 0 1-.62.51h-.002c-.515.291-1.107.404-1.723.464-.86.083-1.787.026-2.598-.097-.806-.123-1.47-.28-1.948-.555-.444-.256-.79-.547-1.037-.925a2.273 2.273 0 0 1-.356-1.301c.029-.837.403-1.437.625-1.897.111-.23.191-.433.236-.583.045-.15.044-.25.046-.24-.005-.029-.127-.355-1.015-.741-1.138-.495-2.322-.673-3.533-.668h-.015a9.711 9.711 0 0 0-.521.016h-.002c-1.163.057-2.35.308-3.541.569.383 1.531.79 2.753.818 4.502-.096 1.297.158 2.114-1.03 2.935-.85.588-1.508.729-2.15.335" transform="translate(-40.698 -95.175)"/><path d="M61.472 101.34v.002c-.3-.003-.603.01-.894.04-.544.055-1.39.165-1.778.306-1.238.364.13 2.344.41 2.913.28.569.285 2.03.14 2.134-.144.103-.375.261-.934.345-.56.084.03-.037-1.589.086-1.62.122-5.506.29-8.265.248-.022.26-.036.521-.097.808-.309 1.442-.63 3.163-.494 4.074.071.473.168.65.414.8.23.14.737.235 1.62-.004.834-.227 1.3-.442 1.887-.456.595-.016 1.555.472 1.965.717.411.245-.03-.008.002 0s.128.05.176.102c.049.053-.276-.523.104.199.379.721.72 3.256.002 4.68-.46.913-1.01 1.49-1.64 1.711-.63.22-1.229.067-1.734-.135-.881-.353-1.584-.7-2.205-.647-1.199 1.94-1.186 4.17-.6 6.602.097.397.212.814.327 1.23 2.68-.556 5.542-1.016 8.337.132 1.064.437 1.73 1.015 1.902 1.857.169.831-.193 1.508-.438 1.986-.122.238-.23.46-.307.642-.07.164-.096.28-.104.324.069.429.309.723.686.945.385.227.89.355 1.35.423.723.104 1.567.152 2.287.086.693-.064 1.032-.338 1.241-.544a2.447 2.447 0 0 0 .303-.437.175.175 0 0 0 .013-.035c-.004-.066-.037-.246-.195-.527-.46-.816-.87-1.595-.817-2.51.028-.476.218-.938.529-1.288.304-.343.698-.586 1.186-.79 1.442-.606 2.96-.609 4.372-.409 1.525.216 2.963.679 4.378 1.083.226-2.09.784-3.9.592-5.77-.058-.565-.287-1.333-.598-1.827-.32-.508-.59-.717-1.036-.642-.648.11-1.472.935-2.707 1.078-.791.092-1.494-.267-1.95-.86-.45-.583-.678-1.335-.78-2.101-.202-1.525.031-3.229.89-4.27.615-.747 1.45-.887 2.15-.74.687.145 1.307.492 1.857.745v-.002c.546.252 1.033.388 1.281.344a.547.547 0 0 0 .353-.188c.113-.124.242-.35.384-.75.604-1.712.206-3.68-.303-5.654-.667.145-1.336.293-2.018.413-1.341.236-2.73.392-4.136.273-.656-.055-1.695-.085-2.58-.476-.442-.195-.903-.514-1.157-1.093-.259-.591-.205-1.313.08-2.014.223-.64 1.082-2.178.692-2.585-.391-.407-1.651-.56-2.554-.571z" transform="translate(-40.698 -95.175)"/><path d="M83.128 98.116c-.484 1.875-1.057 3.757-2.486 5.033-.638.57-1.13.666-1.483.548-.401-.134-.715-.506-1.058-.973-.338-.461-.655-.97-1.076-1.332-.192-.165-.404-.315-.683-.38-.279-.066-.599-.02-.9.102-.489.196-.89.58-1.28 1.047a6.1 6.1 0 0 0-.985 1.632c-.234.591-.356 1.174-.277 1.713.072.487.392.977.905 1.185.463.187.926.156 1.36.154.433 0 .843.01 1.242.147.55.189.79.736.822 1.368.034.66-.145 1.412-.393 1.988l-.008.021c-.74 1.705-1.946 2.893-3.004 4.349l-.664.915.979.099c.924.092 1.788.26 2.468.675.46.281 1.806 1.205 2.794 2.222.497.513.888 1.031 1.047 1.502.078.231.095.422.05.6a.93.93 0 0 1-.345.474c-.301.223-.606.395-.864.532l-.354.186c-.107.058-.189.087-.345.228a.637.637 0 0 1 .062-.045l-.064.041-.209.236-.103.343s.003.126.007.152c.003.017.003.007.004.015v.002c.016.195.061.307.133.476a4.1 4.1 0 0 0 .32.596 5.7 5.7 0 0 0 2.8 2.258c.284.108.908.321 1.548.36.33.02.59.015.912-.13h.002c.08-.037.228-.095.382-.281.153-.186.19-.355.212-.445l.019-.075.003-.078c.023-.585-.037-1.296.072-1.899.153-.657.435-.956 1.009-.909 2.771.239 4.74 1.955 6.693 3.83l.742.714.279-1.155c.55-2.29 1.093-4.464 2.928-5.977.692-.57 1.184-.642 1.527-.509.39.151.676.536.996.995.319.458.605.926 1.07 1.212.194.119.464.232.784.209.32-.024.638-.163.988-.384 1.022-.645 1.778-1.756 2.086-2.942.136-.522.102-.991-.046-1.301-.158-.334-.433-.553-.754-.707-.653-.314-1.468-.373-2.094-.486-.825-.15-1.22-.475-1.345-.878-.13-.417 0-.953.335-1.61.6-1.173 1.887-2.602 3.13-3.911l.498-.526-.449-.432c-1.545-1.49-3.163-3.01-5.252-3.715h-.002c-.473-.16-1.097-.413-1.73-.424h-.003c-.311-.004-.596.04-.883.24v.002c-.22.155-.483.537-.583.937l-.008.036-.006.038c-.116.773-.06 1.467-.217 1.995-.063.212-.198.418-.359.507-.202.111-.492.153-.976.072-.582-.097-1.978-.69-3.021-1.503-.523-.407-.934-.85-1.117-1.3a1.153 1.153 0 0 1-.083-.63c.03-.184.1-.477.308-.593.21-.116.941-.32 1.377-.642h.002c.192-.141.403-.367.518-.64.114-.275.127-.526.123-.774-.006-.142-.036-.192-.08-.3a8.417 8.417 0 0 0-3-3.027c-1.226-.725-2.585-1.135-3.927-1.539-.434-.12-.844-.111-1.02.466zm.912.947c1.186.364 2.357.718 3.345 1.303 1.035.612 1.864 1.488 2.507 2.528-.514.263-1.095.5-1.44.79-.345.29-.729.914-.815 1.434-.084.509 0 .968.155 1.347.301.74.85 1.276 1.44 1.735 1.18.92 2.554 1.545 3.47 1.698.604.1 1.186.088 1.739-.216.594-.327.935-.911 1.088-1.427.264-.884.193-1.664.262-2.17h.1c.3.006.926.206 1.417.371 1.646.554 3.044 1.773 4.431 3.089-1.102 1.174-2.222 2.423-2.888 3.73-.42.823-.73 1.789-.453 2.687.283.913 1.1 1.415 2.138 1.603.691.126 1.472.226 1.84.403.19.091.258.182.278.223.03.064.058.075-.023.387-.21.804-.761 1.598-1.413 2.01-.247.155-.365.183-.407.187-.042.003-.061.002-.172-.066-.144-.088-.455-.473-.772-.929-.317-.454-.714-1.07-1.452-1.356-.783-.304-1.776-.022-2.713.75-1.942 1.6-2.626 3.764-3.146 5.8-1.802-1.676-3.772-3.138-6.589-3.517h-.002c-.346-.095-1.013-.031-1.293.143-.735.501-1.005 1.132-1.168 2.007-.125.69-.082 1.216-.074 1.659-.055.006-.046.01-.104.006-.42-.026-1.035-.215-1.244-.295-.947-.361-1.774-1.006-2.314-1.857-.054-.085-.072-.132-.109-.2l.027-.016c.284-.15.656-.36 1.045-.648.44-.327.789-.798.93-1.35a2.4 2.4 0 0 0-.068-1.379c-.254-.751-.753-1.353-1.295-1.911-1.09-1.124-2.452-2.049-2.99-2.378-.609-.372-1.303-.44-1.981-.56.875-1.094 1.878-2.251 2.596-3.921.294-.823.543-1.907.513-2.658-.049-.97-.489-2.013-1.52-2.367-.579-.2-1.131-.204-1.58-.203-.45.002-.786-.006-.97-.08h-.002c-.264-.107-.236-.108-.268-.33-.025-.17.021-.553.183-.962a4.67 4.67 0 0 1 .725-1.192c.29-.348.617-.59.705-.626.142-.057.176-.05.22-.04.045.011.127.052.263.17.235.201.56.671.92 1.161.354.484.791 1.08 1.543 1.33.8.267 1.784-.052 2.671-.846 1.594-1.424 2.235-3.317 2.714-5.051zm11.705 7.023c-.02.014.042-.002.042 0l-.008.035c.05-.2-.028-.04-.034-.035zM79.472 122.45a.198.198 0 0 1 .005.023v.014c-.002-.01-.003-.03-.005-.037zm-.29.732-.006.01-.044.027c.016-.01.033-.024.05-.036z" transform="translate(-40.698 -95.175)"/><path d="M76.694 128.845c-.85-.012-1.668.253-2.434.67-.01.592-.015 1.17.109 1.772.323 1.573.422 3.553-.07 5.147-.247.804-.684 1.535-1.347 1.891-.663.356-1.467.296-2.362-.159-.522-.266-1.059-.62-1.487-.757-.223-.072-.392-.096-.522-.069-.13.027-.232.094-.362.27-.53.719-.681 1.823-.497 2.876.177 1.012.418 1.438.543 1.56.143.137.26.154.604.055.548-.158 1.523-.857 2.573-.972l.02-.002.5.058c.686.081 1.247.562 1.622 1.19.372.62.591 1.37.73 2.136.279 1.532.25 3.16.083 4.232-.14.91-.394 1.72-.632 2.53 1.719-.385 3.485-.692 5.307-.36 1.174.214 2.749.574 3.762 1.977l.088.122.046.159c.162.551.16 1.114.024 1.578-.13.45-.348.772-.533 1.023-.181.246-.336.444-.437.606-.102.16-.141.275-.145.336-.01.17 0 .197.07.315.057.1.186.242.39.366.408.246 1.106.414 1.843.45a7.842 7.842 0 0 0 2.174-.21 4.28 4.28 0 0 0 .822-.296c.218-.106.385-.242.377-.233l.029-.031c.025-.035.05-.072.05-.068 0-.004 0-.017-.003-.05a2.733 2.733 0 0 0-.21-.579c-.26-.548-.839-1.333-.822-2.46.01-.657.27-1.21.598-1.576.32-.357.696-.575 1.074-.736.759-.323 1.57-.418 2.054-.458 1.653-.136 3.252.296 4.755.765.457.142.905.29 1.352.434.325-2.258.902-4.247.598-6.217-.071-.46-.25-1.169-.486-1.684-.238-.518-.495-.762-.675-.779-.351-.032-.716.14-1.174.418-.457.277-1.005.665-1.695.742-.745.082-1.406-.291-1.84-.908-.428-.608-.653-1.394-.754-2.196-.203-1.596.016-3.377.794-4.493.568-.813 1.358-.984 2.024-.835.65.146 1.243.51 1.769.779.524.267.99.413 1.237.365a.527.527 0 0 0 .346-.2c.11-.132.235-.373.37-.798.612-1.918.27-3.894-.246-6.054-2.815-.851-5.49-1.534-8.089-.267a.727.727 0 0 0-.223.148c-.024.028-.018.021-.026.056.001-.003-.01.178.07.44.162.522.611 1.29.911 1.978l.004.009.029.063.024.084V133c.162.635.016 1.297-.274 1.727-.272.404-.618.636-.952.81-.675.353-1.399.484-1.724.533a5.888 5.888 0 0 1-3.973-.795c-.512-.311-.876-.594-1.133-1.02-.282-.466-.318-1.084-.172-1.557.252-.814.715-1.266.971-1.89a.663.663 0 0 0 .047-.14c.001-.013 0-.006-.007-.037a.761.761 0 0 0-.184-.268c-.264-.267-.865-.595-1.54-.826-1.356-.462-3.07-.659-3.583-.686-.062-.002-.121-.006-.178-.006z" transform="translate(-40.698 -95.175)"/></svg>
           </span>
           <span class="logo-image default-animation" data-r-logo-variant="neon">
-<img alt="" class="bg-white border lazy rounded figure-image" height="252" loading="lazy" src="/hugo-theme-relearn/images/magic.gif" width="252">
+<img alt="" class="lazy rounded figure-image" height="252" loading="lazy" src="/hugo-theme-relearn/images/magic.gif" width="252">
           </span>
           <span class="logo-title default-animation">Relearn</span>
         </a>
@@ -140,7 +78,7 @@
             <div class="topbar-button topbar-button-toc default-animation" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
 <span class="btn cstyle button link noborder interactive"><button data-button-action="toggle-flyout" type="button" title="Table of Contents (CTRL&#43;ALT&#43;t)" aria-expanded="false"><i class="fa-fw fas fa-table-list" aria-hidden="true"></i> <span class="title">Table of Contents</span></button></span>
               <div class="topbar-content">
-                <div class="topbar-content-wrapper" tabindex="-1">
+                <div class="topbar-content-wrapper">
 <nav class="TableOfContents" aria-label="Table of Contents">
   <ul>
     <li><a href="#configure-search">Configure Search</a></li>
@@ -148,7 +86,14 @@
     <li><a href="#search-adapter--engine">Search Adapter / Engine</a>
       <ul>
         <li><a href="#lunr">Lunr</a></li>
+        <li><a href="#hugo">Hugo</a></li>
         <li><a href="#experimental-adapters">Experimental Adapters</a></li>
+      </ul>
+    </li>
+    <li><a href="#excluding-pages">Excluding Pages</a>
+      <ul>
+        <li><a href="#with-lunr-and-orama">With Lunr and Orama</a></li>
+        <li><a href="#with-hugos-search">With Hugo&rsquo;s Search</a></li>
       </ul>
     </li>
     <li><a href="#publishing-the-search-index-as-json">Publishing the Search Index as JSON</a></li>
@@ -167,8 +112,8 @@
             </div>
           </div>
           <div class="topbar-area topbar-area-middle" data-area="middle">
-            <nav class="topbar-breadcrumbs breadcrumbs highlightable" aria-label="Breadcrumbs" data-overflow-title="Configuration &gt; Sidebar &gt; Search">
-              <ol itemscope itemtype="http://schema.org/BreadcrumbList"><li class="topbar-breadcrumbs-divider" aria-hidden="true">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class="a11y-only"><a itemprop="item" href="/hugo-theme-relearn/index.html" tabindex="-1"><span itemprop="name">Hugo Relearn Theme</span></a><meta itemprop="position" content="1">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/hugo-theme-relearn/configuration/index.html"><span itemprop="name">Configuration</span></a><meta itemprop="position" content="2">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/hugo-theme-relearn/configuration/sidebar/index.html"><span itemprop="name">Sidebar</span></a><meta itemprop="position" content="3">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class="" aria-current="page"><span itemprop="name">Search</span><meta itemprop="position" content="4"></li>
+            <nav class="topbar-breadcrumbs breadcrumbs highlightable" aria-label="Breadcrumbs">
+              <ol itemscope itemtype="http://schema.org/BreadcrumbList"><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class="a11y-only"><a itemprop="item" href="/hugo-theme-relearn/index.html" tabindex="-1"><span itemprop="name">Hugo Relearn Theme</span></a><meta itemprop="position" content="1"><span class="breadcrumbs-separator">&nbsp;>&nbsp;</span></li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/hugo-theme-relearn/configuration/index.html"><span itemprop="name">Configuration</span></a><meta itemprop="position" content="2"><span class="breadcrumbs-separator">&nbsp;>&nbsp;</span></li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/hugo-theme-relearn/configuration/sidebar/index.html"><span itemprop="name">Sidebar</span></a><meta itemprop="position" content="3"><span class="breadcrumbs-separator">&nbsp;>&nbsp;</span></li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class="" aria-current="page"><span itemprop="name">Search</span><meta itemprop="position" content="4"></li>
               </ol>
             </nav>
           </div>
@@ -182,18 +127,18 @@
             <div class="topbar-button topbar-button-more default-animation" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
 <span class="btn cstyle button link noborder interactive"><button data-button-action="toggle-flyout" type="button" title="More" aria-expanded="false"><i class="fa-fw fas fa-ellipsis-v" aria-hidden="true"></i> <span class="title">More</span></button></span>
               <div class="topbar-content">
-                <div class="topbar-content-wrapper" tabindex="-1">
+                <div class="topbar-content-wrapper">
                   <div class="topbar-area topbar-area-more" data-area="more">
-            <div class="topbar-button topbar-button-edit default-animation" data-content-empty="disable" data-width-s="area-more" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="show" data-title-width-l="show">
-<span class="btn cstyle button link noborder interactive"><a href="https://github.com/McShelby/hugo-theme-relearn/edit/main/docs/content/configuration/sidebar/search/_index.en.md" rel="external" target="_self" title="Edit page (CTRL&#43;ALT&#43;w)"><i class="fa-fw fas fa-pen" aria-hidden="true"></i> <span class="title">Edit page</span></a></span>
+            <div class="topbar-button topbar-button-edit default-animation" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="show" data-title-width-l="show">
+<span class="btn cstyle button link noborder interactive"><a href="https://github.com/McShelby/hugo-theme-relearn/edit/main/docs/content/configuration/sidebar/search/index.en.md" rel="external" target="_self" title="Edit page (CTRL&#43;ALT&#43;w)"><i class="fa-fw fas fa-pen" aria-hidden="true"></i> <span class="title">Edit page</span></a></span>
             </div>
-            <div class="topbar-button topbar-button-source default-animation" data-content-empty="disable" data-width-s="area-more" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="show" data-title-width-l="show">
+            <div class="topbar-button topbar-button-source default-animation" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="show" data-title-width-l="show">
 <span class="btn cstyle button link noborder interactive"><a href="/hugo-theme-relearn/configuration/sidebar/search/index.source.md" title="Show source code"><i class="fa-fw fas fa-code" aria-hidden="true"></i> <span class="title">Show source code</span></a></span>
             </div>
-            <div class="topbar-button topbar-button-markdown default-animation" data-content-empty="disable" data-width-s="area-more" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="show" data-title-width-l="show">
+            <div class="topbar-button topbar-button-markdown default-animation" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="show" data-title-width-l="show">
 <span class="btn cstyle button link noborder interactive"><a href="/hugo-theme-relearn/configuration/sidebar/search/index.md" title="Show Markdown"><i class="fa-fw fab fa-markdown" aria-hidden="true"></i> <span class="title">Show Markdown</span></a></span>
             </div>
-            <div class="topbar-button topbar-button-print default-animation" data-content-empty="disable" data-width-s="area-more" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="show" data-title-width-l="show">
+            <div class="topbar-button topbar-button-print default-animation" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="show" data-title-width-l="show">
 <span class="btn cstyle button link noborder interactive"><a href="/hugo-theme-relearn/configuration/sidebar/search/index.print.html" title="Print whole chapter (CTRL&#43;ALT&#43;p)"><i class="fa-fw fas fa-print" aria-hidden="true"></i> <span class="title">Print whole chapter</span></a></span>
             </div>
                   </div>
@@ -204,9 +149,10 @@
         </div>
       </header>
       <div id="R-main-overlay"></div>
-      <main id="R-body-inner" class="highlightable configuration" tabindex="-1">
+      <main id="R-main" class="highlightable configuration">
         <div class="flex-block-wrapper">
 <article class="default">
+  <div class="article-breadcrumbs">Configuration &gt; Sidebar</div>
   <header class="headline">
   </header>
 
@@ -214,13 +160,13 @@
 
 
 
-<div role="note" aria-labelledby="R-box-label-254c3b7c98f8071710c2268bda72836a" class="box cstyle callout note">
-  <div id="R-box-label-254c3b7c98f8071710c2268bda72836a" class="box-label">
+<div role="note" aria-labelledby="R-box-label-f847c4ae1c8bc80c312a166d0c29d5dd" class="box cstyle callout note">
+  <div id="R-box-label-f847c4ae1c8bc80c312a166d0c29d5dd" class="box-label">
     <i class="fa-fw fas fa-exclamation-circle" aria-hidden="true"></i> 
     Note
   </div>
   <div class="box-content">
-<p>The search term will be <a href="/hugo-theme-relearn/configuration/publishing/storedinformation/index.html">stored in the reader&rsquo;s browser</a> as long as it is present.</p>
+<p>The search term and the words found for it will be <a href="/hugo-theme-relearn/configuration/publishing/storedinformation/index.html">stored in the reader&rsquo;s browser</a>.</p>
   </div>
 </div>
 <h2 id="configure-search">Configure Search<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h2>
@@ -239,24 +185,24 @@
 </ul>
 <div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
   <div class="tab-nav">
-    <div class="tab-nav-title" id="R-tabs-title-034cb86261a61fc9d3a155526aef7481">hugo.</div>
-    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-034cb86261a61fc9d3a155526aef7481">
+    <div class="tab-nav-title" id="R-tabs-title-47630ca76316ec460794f9dd660d22cb">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-47630ca76316ec460794f9dd660d22cb">
       <button
-        role="tab" id="R-tab-id-ad582a06daae33dd366f39007042860a-tab" aria-controls="R-tab-id-ad582a06daae33dd366f39007042860a" aria-selected="true"
+        role="tab" id="R-tab-id-47630ca76316ec460794f9dd660d22cb-0-tab" aria-controls="R-tab-id-47630ca76316ec460794f9dd660d22cb-0" aria-selected="true"
         data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
         class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
       >
         <span class="tab-nav-text">yaml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-4d595144a54fcada3cdc900c74ab0885-tab" aria-controls="R-tab-id-4d595144a54fcada3cdc900c74ab0885" aria-selected="false"
+        role="tab" id="R-tab-id-47630ca76316ec460794f9dd660d22cb-1-tab" aria-controls="R-tab-id-47630ca76316ec460794f9dd660d22cb-1" aria-selected="false"
         data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
         <span class="tab-nav-text">toml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-b4b9fd9ccbf4c7c79eca450effb65dd7-tab" aria-controls="R-tab-id-b4b9fd9ccbf4c7c79eca450effb65dd7" aria-selected="false"
+        role="tab" id="R-tab-id-47630ca76316ec460794f9dd660d22cb-2-tab" aria-controls="R-tab-id-47630ca76316ec460794f9dd660d22cb-2" aria-selected="false"
         data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
@@ -266,7 +212,7 @@
   </div>
   <div class="tab-content-container">
     <div
-      id="R-tab-id-ad582a06daae33dd366f39007042860a" role="tabpanel" aria-labelledby="R-tab-id-ad582a06daae33dd366f39007042860a-tab"
+      id="R-tab-id-47630ca76316ec460794f9dd660d22cb-0" role="tabpanel" aria-labelledby="R-tab-id-47630ca76316ec460794f9dd660d22cb-0-tab"
       data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
       class="tab-content tab-panel-style cstyle code active codify">
       <div class="tab-content-text">
@@ -280,9 +226,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-4d595144a54fcada3cdc900c74ab0885" role="tabpanel" aria-labelledby="R-tab-id-4d595144a54fcada3cdc900c74ab0885-tab"
+      id="R-tab-id-47630ca76316ec460794f9dd660d22cb-1" role="tabpanel" aria-labelledby="R-tab-id-47630ca76316ec460794f9dd660d22cb-1-tab"
       data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">params</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
@@ -296,9 +242,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-b4b9fd9ccbf4c7c79eca450effb65dd7" role="tabpanel" aria-labelledby="R-tab-id-b4b9fd9ccbf4c7c79eca450effb65dd7-tab"
+      id="R-tab-id-47630ca76316ec460794f9dd660d22cb-2" role="tabpanel" aria-labelledby="R-tab-id-47630ca76316ec460794f9dd660d22cb-2-tab"
       data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">   <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
@@ -325,24 +271,24 @@
 </ul>
 <div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
   <div class="tab-nav">
-    <div class="tab-nav-title" id="R-tabs-title-c3b2fa3d060699a339c90873dc63fb99">hugo.</div>
-    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-c3b2fa3d060699a339c90873dc63fb99">
+    <div class="tab-nav-title" id="R-tabs-title-270cd1a3458fe04f54da24a9cdc7c3ab">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-270cd1a3458fe04f54da24a9cdc7c3ab">
       <button
-        role="tab" id="R-tab-id-cb5808e1267b00caaa2ab0c6838263a5-tab" aria-controls="R-tab-id-cb5808e1267b00caaa2ab0c6838263a5" aria-selected="true"
+        role="tab" id="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-0-tab" aria-controls="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-0" aria-selected="true"
         data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
         class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
       >
         <span class="tab-nav-text">yaml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-8c23dfeeb1b96cb66e81e4193d264eb5-tab" aria-controls="R-tab-id-8c23dfeeb1b96cb66e81e4193d264eb5" aria-selected="false"
+        role="tab" id="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-1-tab" aria-controls="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-1" aria-selected="false"
         data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
         <span class="tab-nav-text">toml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-9dad0213aec983b70d2a04f972787094-tab" aria-controls="R-tab-id-9dad0213aec983b70d2a04f972787094" aria-selected="false"
+        role="tab" id="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-2-tab" aria-controls="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-2" aria-selected="false"
         data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
@@ -352,7 +298,7 @@
   </div>
   <div class="tab-content-container">
     <div
-      id="R-tab-id-cb5808e1267b00caaa2ab0c6838263a5" role="tabpanel" aria-labelledby="R-tab-id-cb5808e1267b00caaa2ab0c6838263a5-tab"
+      id="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-0" role="tabpanel" aria-labelledby="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-0-tab"
       data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
       class="tab-content tab-panel-style cstyle code active codify">
       <div class="tab-content-text">
@@ -365,9 +311,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-8c23dfeeb1b96cb66e81e4193d264eb5" role="tabpanel" aria-labelledby="R-tab-id-8c23dfeeb1b96cb66e81e4193d264eb5-tab"
+      id="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-1" role="tabpanel" aria-labelledby="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-1-tab"
       data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">params</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
@@ -379,9 +325,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-9dad0213aec983b70d2a04f972787094" role="tabpanel" aria-labelledby="R-tab-id-9dad0213aec983b70d2a04f972787094-tab"
+      id="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-2" role="tabpanel" aria-labelledby="R-tab-id-270cd1a3458fe04f54da24a9cdc7c3ab-2-tab"
       data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">   <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
@@ -401,8 +347,8 @@
 </div>
 
 
-<div role="note" aria-labelledby="R-box-label-a180b04035f4cfa605f424cfc0f30c4a" class="box cstyle callout note">
-  <div id="R-box-label-a180b04035f4cfa605f424cfc0f30c4a" class="box-label">
+<div role="note" aria-labelledby="R-box-label-deef7d4b2d2daa58c6e912a3745b1f15" class="box cstyle callout note">
+  <div id="R-box-label-deef7d4b2d2daa58c6e912a3745b1f15" class="box-label">
     <i class="fa-fw fas fa-exclamation-circle" aria-hidden="true"></i> 
     Note
   </div>
@@ -413,27 +359,27 @@
 </div>
 <h2 id="search-adapter--engine">Search Adapter / Engine<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h2>
 <p><span class="badge cstyle cyan badge-with-title"><span class="badge-title"><i class="fa-fw fas fa-gears" aria-hidden="true"></i></span><span class="badge-content">Option</span></span> The theme supports different search engines through adapters. Each different adapter may have its own set of configuration.</p>
-<p>By default, it uses the <a href="https://lunrjs.com/" rel="external" target="_self">Lunr</a> search engine.</p>
+<p>By default, it uses the <a class="print-url" href="https://lunrjs.com/" rel="external" target="_self">Lunr</a> search engine.</p>
 <div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
   <div class="tab-nav">
-    <div class="tab-nav-title" id="R-tabs-title-138221cca400f14d7b65e2d2ef9d6efc">hugo.</div>
-    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-138221cca400f14d7b65e2d2ef9d6efc">
+    <div class="tab-nav-title" id="R-tabs-title-baed0829b81887bec897f75525d1fcf8">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-baed0829b81887bec897f75525d1fcf8">
       <button
-        role="tab" id="R-tab-id-a5bf5a96403a101745ec4408f4c900d5-tab" aria-controls="R-tab-id-a5bf5a96403a101745ec4408f4c900d5" aria-selected="true"
+        role="tab" id="R-tab-id-baed0829b81887bec897f75525d1fcf8-0-tab" aria-controls="R-tab-id-baed0829b81887bec897f75525d1fcf8-0" aria-selected="true"
         data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
         class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
       >
         <span class="tab-nav-text">yaml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-3db649ec7766927af99687f5654cceac-tab" aria-controls="R-tab-id-3db649ec7766927af99687f5654cceac" aria-selected="false"
+        role="tab" id="R-tab-id-baed0829b81887bec897f75525d1fcf8-1-tab" aria-controls="R-tab-id-baed0829b81887bec897f75525d1fcf8-1" aria-selected="false"
         data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
         <span class="tab-nav-text">toml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-e9981379df5f5b1a4689afc33b661b19-tab" aria-controls="R-tab-id-e9981379df5f5b1a4689afc33b661b19" aria-selected="false"
+        role="tab" id="R-tab-id-baed0829b81887bec897f75525d1fcf8-2-tab" aria-controls="R-tab-id-baed0829b81887bec897f75525d1fcf8-2" aria-selected="false"
         data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
@@ -443,7 +389,7 @@
   </div>
   <div class="tab-content-container">
     <div
-      id="R-tab-id-a5bf5a96403a101745ec4408f4c900d5" role="tabpanel" aria-labelledby="R-tab-id-a5bf5a96403a101745ec4408f4c900d5-tab"
+      id="R-tab-id-baed0829b81887bec897f75525d1fcf8-0" role="tabpanel" aria-labelledby="R-tab-id-baed0829b81887bec897f75525d1fcf8-0-tab"
       data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
       class="tab-content tab-panel-style cstyle code active codify">
       <div class="tab-content-text">
@@ -454,9 +400,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-3db649ec7766927af99687f5654cceac" role="tabpanel" aria-labelledby="R-tab-id-3db649ec7766927af99687f5654cceac-tab"
+      id="R-tab-id-baed0829b81887bec897f75525d1fcf8-1" role="tabpanel" aria-labelledby="R-tab-id-baed0829b81887bec897f75525d1fcf8-1-tab"
       data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">params</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
@@ -465,9 +411,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-e9981379df5f5b1a4689afc33b661b19" role="tabpanel" aria-labelledby="R-tab-id-e9981379df5f5b1a4689afc33b661b19-tab"
+      id="R-tab-id-baed0829b81887bec897f75525d1fcf8-2" role="tabpanel" aria-labelledby="R-tab-id-baed0829b81887bec897f75525d1fcf8-2-tab"
       data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">   <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
@@ -484,12 +430,15 @@
 </div>
 <h3 id="lunr">Lunr<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h3>
 <p><code>lunr</code> is the default search adapter.</p>
+<p>It finds other forms of a word, so &ldquo;installing&rdquo; finds &ldquo;install&rdquo;, if the <a class="print-url" href="https://github.com/MihaiValentin/lunr-languages" rel="external" target="_self">language support of Lunr</a> has a stemmer for your page&rsquo;s language. Common words, like &ldquo;the&rdquo; or &ldquo;and&rdquo;, are left out of the search index. In French, Hungarian, Italian, Polish, Portuguese, Romanian, Spanish and Turkish, words are also found if typed without their accents.</p>
+<p>A name written as one word is found by its parts as well, so &ldquo;edit&rdquo; finds &ldquo;editURL&rdquo;. The other way round, a search for &ldquo;editURL&rdquo; also lists pages holding only &ldquo;edit&rdquo; or &ldquo;url&rdquo;.</p>
+<p>For a word found on none of your pages, the search page and the popup suggest the word it was most likely meant as, like &ldquo;mermaid&rdquo; for &ldquo;mermiad&rdquo;. There is no suggestion for words of less than four letters, or with a typo in their first letter, unless it was swapped with the second.</p>
+<p>Pages that match far worse than the best one are left out of a long result list.</p>
 <h4 id="supported-languages">Supported Languages<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h4>
 <p>Lunr doesn&rsquo;t support all languages of the theme. Content of an unsupported language is dropped from the search index, so searching it will not return any results. The theme warns you about this during your Hugo build. Currently unsupported are</p>
 <ul>
 <li>Czech</li>
 <li>Indonesian</li>
-<li>Persian</li>
 <li>Swahili</li>
 <li>Ukrainian</li>
 </ul>
@@ -497,24 +446,24 @@
 <p><span class="badge cstyle cyan badge-with-title"><span class="badge-title"><i class="fa-fw fas fa-gears" aria-hidden="true"></i></span><span class="badge-content">Option</span></span> In case your page&rsquo;s content contains text in multiple languages (for example, you are writing a Piratish documentation for your English API), you can set those languages in <code>search.adapter.params.additionalContentLanguage</code> to broaden the search.</p>
 <div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
   <div class="tab-nav">
-    <div class="tab-nav-title" id="R-tabs-title-dcc543ac8c994f3c487cde22b452085b">hugo.</div>
-    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-dcc543ac8c994f3c487cde22b452085b">
+    <div class="tab-nav-title" id="R-tabs-title-33f47850827d2d46222cdbde9ab21911">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-33f47850827d2d46222cdbde9ab21911">
       <button
-        role="tab" id="R-tab-id-83f5075c9a9a6a4b2813a2d0b078684e-tab" aria-controls="R-tab-id-83f5075c9a9a6a4b2813a2d0b078684e" aria-selected="true"
+        role="tab" id="R-tab-id-33f47850827d2d46222cdbde9ab21911-0-tab" aria-controls="R-tab-id-33f47850827d2d46222cdbde9ab21911-0" aria-selected="true"
         data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
         class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
       >
         <span class="tab-nav-text">yaml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-8046bb2337f936772326c4cfc001b86e-tab" aria-controls="R-tab-id-8046bb2337f936772326c4cfc001b86e" aria-selected="false"
+        role="tab" id="R-tab-id-33f47850827d2d46222cdbde9ab21911-1-tab" aria-controls="R-tab-id-33f47850827d2d46222cdbde9ab21911-1" aria-selected="false"
         data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
         <span class="tab-nav-text">toml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-0ebb65f38b80e68b7ef5b65dec85ab6e-tab" aria-controls="R-tab-id-0ebb65f38b80e68b7ef5b65dec85ab6e" aria-selected="false"
+        role="tab" id="R-tab-id-33f47850827d2d46222cdbde9ab21911-2-tab" aria-controls="R-tab-id-33f47850827d2d46222cdbde9ab21911-2" aria-selected="false"
         data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
@@ -524,7 +473,7 @@
   </div>
   <div class="tab-content-container">
     <div
-      id="R-tab-id-83f5075c9a9a6a4b2813a2d0b078684e" role="tabpanel" aria-labelledby="R-tab-id-83f5075c9a9a6a4b2813a2d0b078684e-tab"
+      id="R-tab-id-33f47850827d2d46222cdbde9ab21911-0" role="tabpanel" aria-labelledby="R-tab-id-33f47850827d2d46222cdbde9ab21911-0-tab"
       data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
       class="tab-content tab-panel-style cstyle code active codify">
       <div class="tab-content-text">
@@ -537,9 +486,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-8046bb2337f936772326c4cfc001b86e" role="tabpanel" aria-labelledby="R-tab-id-8046bb2337f936772326c4cfc001b86e-tab"
+      id="R-tab-id-33f47850827d2d46222cdbde9ab21911-1" role="tabpanel" aria-labelledby="R-tab-id-33f47850827d2d46222cdbde9ab21911-1-tab"
       data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">params</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
@@ -549,9 +498,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-0ebb65f38b80e68b7ef5b65dec85ab6e" role="tabpanel" aria-labelledby="R-tab-id-0ebb65f38b80e68b7ef5b65dec85ab6e-tab"
+      id="R-tab-id-33f47850827d2d46222cdbde9ab21911-2" role="tabpanel" aria-labelledby="R-tab-id-33f47850827d2d46222cdbde9ab21911-2-tab"
       data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">   <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
@@ -573,8 +522,8 @@
 <p>You can add multiple languages to this array.</p>
 
 
-<div role="note" aria-labelledby="R-box-label-8cd822a5b3538670fe7d33836e3d0901" class="box cstyle callout note">
-  <div id="R-box-label-8cd822a5b3538670fe7d33836e3d0901" class="box-label">
+<div role="note" aria-labelledby="R-box-label-7a8d89a1a06b82f7e7b315e500dfa457" class="box cstyle callout note">
+  <div id="R-box-label-7a8d89a1a06b82f7e7b315e500dfa457" class="box-label">
     <i class="fa-fw fas fa-exclamation-circle" aria-hidden="true"></i> 
     Note
   </div>
@@ -582,30 +531,29 @@
 <p>Use the base language code. For example, if your page is using <code>zh-CN</code>, add <code>zh</code> to this parameter.</p>
   </div>
 </div>
-<h3 id="experimental-adapters">Experimental Adapters<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h3>
-<p>The theme also ships with the additional experimental <code>orama</code> and <code>orama-esm</code> (not usable for headless server deployments) adapters.</p>
-<h2 id="publishing-the-search-index-as-json">Publishing the Search Index as JSON<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h2>
-<p><span class="badge cstyle cyan badge-with-title"><span class="badge-title"><i class="fa-fw fas fa-gears" aria-hidden="true"></i></span><span class="badge-content">Option</span></span> The search popup loads its index as a script, so your site&rsquo;s search keeps working when it is opened from the file system. If other tools want to read your index, like an MCP server, set <code>search.index.json</code> to <code>true</code> to additionally write the same data as a plain JSON file.</p>
+<p>All languages of a page share one search index, so every word is treated by the rules of all of them. The common words of one language are left out for the other as well, the accents one language ignores are ignored in the other&rsquo;s words too, and each word is reduced by the stemmers of all languages one after the other, which can make it match more broadly than any of the languages alone would.</p>
+<h3 id="hugo">Hugo<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h3>
+<p>The <code>hugo</code> adapter uses the <a class="print-url" href="https://gohugo.io/configuration/search/" rel="external" target="_self">search index Hugo builds itself</a>, available with Hugo <span class="badge cstyle hugo badge-with-title"><span class="badge-title"><i class="fa-fw fab fa-hackerrank" aria-hidden="true"></i></span><span class="badge-content">0.172.0</span></span> or higher. Enable it in your project configuration in addition to selecting the adapter.</p>
 <div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
   <div class="tab-nav">
-    <div class="tab-nav-title" id="R-tabs-title-b84d7e849f21d7b202511863a9163d0a">hugo.</div>
-    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-b84d7e849f21d7b202511863a9163d0a">
+    <div class="tab-nav-title" id="R-tabs-title-580ae11d7d90d7811f5380307a243a82">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-580ae11d7d90d7811f5380307a243a82">
       <button
-        role="tab" id="R-tab-id-4c847a2432c952c7af37c3c6f698b28c-tab" aria-controls="R-tab-id-4c847a2432c952c7af37c3c6f698b28c" aria-selected="true"
+        role="tab" id="R-tab-id-580ae11d7d90d7811f5380307a243a82-0-tab" aria-controls="R-tab-id-580ae11d7d90d7811f5380307a243a82-0" aria-selected="true"
         data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
         class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
       >
         <span class="tab-nav-text">yaml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-b02c55cf64ab87f3e82d7f61c31c3638-tab" aria-controls="R-tab-id-b02c55cf64ab87f3e82d7f61c31c3638" aria-selected="false"
+        role="tab" id="R-tab-id-580ae11d7d90d7811f5380307a243a82-1-tab" aria-controls="R-tab-id-580ae11d7d90d7811f5380307a243a82-1" aria-selected="false"
         data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
         <span class="tab-nav-text">toml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-4a650893bce63bb1a1bcbdf771fbba1e-tab" aria-controls="R-tab-id-4a650893bce63bb1a1bcbdf771fbba1e" aria-selected="false"
+        role="tab" id="R-tab-id-580ae11d7d90d7811f5380307a243a82-2-tab" aria-controls="R-tab-id-580ae11d7d90d7811f5380307a243a82-2" aria-selected="false"
         data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
@@ -615,7 +563,336 @@
   </div>
   <div class="tab-content-container">
     <div
-      id="R-tab-id-4c847a2432c952c7af37c3c6f698b28c" role="tabpanel" aria-labelledby="R-tab-id-4c847a2432c952c7af37c3c6f698b28c-tab"
+      id="R-tab-id-580ae11d7d90d7811f5380307a243a82-0" role="tabpanel" aria-labelledby="R-tab-id-580ae11d7d90d7811f5380307a243a82-0-tab"
+      data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
+      class="tab-content tab-panel-style cstyle code active codify">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">params</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">search</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">adapter</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">identifier</span><span class="p">:</span><span class="w"> </span><span class="l">hugo</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">search</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">enable</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span></span></span></code></pre></div>
+      </div>
+    </div>
+    <div
+      id="R-tab-id-580ae11d7d90d7811f5380307a243a82-1" role="tabpanel" aria-labelledby="R-tab-id-580ae11d7d90d7811f5380307a243a82-1-tab"
+      data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">params</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">    <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">.</span><span class="nx">adapter</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">      <span class="nx">identifier</span> <span class="p">=</span> <span class="s1">&#39;hugo&#39;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="p">[</span><span class="nx">search</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">enable</span> <span class="p">=</span> <span class="kc">true</span></span></span></code></pre></div>
+      </div>
+    </div>
+    <div
+      id="R-tab-id-580ae11d7d90d7811f5380307a243a82-2" role="tabpanel" aria-labelledby="R-tab-id-580ae11d7d90d7811f5380307a243a82-2-tab"
+      data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">   <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;search&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">         <span class="nt">&#34;adapter&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="nt">&#34;identifier&#34;</span><span class="p">:</span> <span class="s2">&#34;hugo&#34;</span>
+</span></span><span class="line"><span class="cl">         <span class="p">}</span>
+</span></span><span class="line"><span class="cl">      <span class="p">}</span>
+</span></span><span class="line"><span class="cl">   <span class="p">},</span>
+</span></span><span class="line"><span class="cl">   <span class="nt">&#34;search&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;enable&#34;</span><span class="p">:</span> <span class="kc">true</span>
+</span></span><span class="line"><span class="cl">   <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span></span></span></code></pre></div>
+      </div>
+    </div>
+  </div>
+</div>
+<p>The theme configures <a class="print-url" href="https://gohugo.io/configuration/search/" rel="external" target="_self">Hugo&rsquo;s search options</a> to index your content pages split into their sections, without taxonomy and term pages, and to search Hugo&rsquo;s default fields together with the front matter <code>tags</code>. Like Hugo&rsquo;s own documentation, only the best matching sections are shown, grouped by their page, and each result jumps to its best matching section. Each of these options you set in your project configuration replaces the theme&rsquo;s. The theme&rsquo;s options for its own index, like <code>search.index.template</code> and <code>search.index.json</code>, as well as <code>search.adapter.params.additionalContentLanguage</code>, <code>disableSearchHiddenPages</code> and the front matter <code>search.exclude</code> don&rsquo;t apply.</p>
+
+
+<div role="note" aria-labelledby="R-box-label-c0e85be343cf53c445b10da100c38454" class="box cstyle callout warning">
+  <div id="R-box-label-c0e85be343cf53c445b10da100c38454" class="box-label">
+    <i class="fa-fw fas fa-exclamation-triangle" aria-hidden="true"></i> 
+    Warning
+  </div>
+  <div class="box-content">
+<p>Hugo loads its search client and index in a way browsers refuse for pages opened from the file system. This adapter only works if your site is served by a web server. Hugo <a class="print-url" href="https://github.com/gohugoio/hugo/issues/15721" rel="external" target="_self">may support the file system</a> in the future.</p>
+  </div>
+</div>
+<h3 id="experimental-adapters">Experimental Adapters<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h3>
+<p>The theme also ships with the additional experimental <code>orama</code> adapter.</p>
+<p>In contrast to Lunr, it also lists pages that hardly match, marks words only as typed, not their other forms, and doesn&rsquo;t suggest another word for a typo. <code>search.adapter.params.additionalContentLanguage</code> doesn&rsquo;t apply.</p>
+<h2 id="excluding-pages">Excluding Pages<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h2>
+<p>How to leave pages out of the search results depends on your search adapter.</p>
+<h3 id="with-lunr-and-orama">With Lunr and Orama<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h3>
+<p><span class="badge cstyle frontmatter badge-with-title"><span class="badge-title"><i class="fa-fw fab fa-markdown" aria-hidden="true"></i></span><span class="badge-content">Front Matter</span></span> Set <code>search.exclude</code> to <code>true</code> to leave a page out. This only works with the <code>lunr</code> and <code>orama</code> adapters.</p>
+<div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
+  <div class="tab-nav">
+    <div class="tab-nav-title">&#8203;</div>
+    <div class="tab-nav-list" role="tablist">
+      <button
+        role="tab" id="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-0-tab" aria-controls="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-0" aria-selected="true"
+        data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
+        class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
+      >
+        <span class="tab-nav-text">yaml</span>
+      </button>
+      <button
+        role="tab" id="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-1-tab" aria-controls="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-1" aria-selected="false"
+        data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
+        class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
+      >
+        <span class="tab-nav-text">toml</span>
+      </button>
+      <button
+        role="tab" id="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-2-tab" aria-controls="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-2" aria-selected="false"
+        data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
+        class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
+      >
+        <span class="tab-nav-text">json</span>
+      </button>
+    </div>
+  </div>
+  <div class="tab-content-container">
+    <div
+      id="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-0" role="tabpanel" aria-labelledby="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-0-tab"
+      data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
+      class="tab-content tab-panel-style cstyle code active codify">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nn">---</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">params</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">search</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">exclude</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nn">---</span></span></span></code></pre></div>
+      </div>
+    </div>
+    <div
+      id="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-1" role="tabpanel" aria-labelledby="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-1-tab"
+      data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="err">+++</span>
+</span></span><span class="line"><span class="cl"><span class="p">[</span><span class="nx">params</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">exclude</span> <span class="p">=</span> <span class="kc">true</span>
+</span></span><span class="line"><span class="cl"><span class="err">+++</span></span></span></code></pre></div>
+      </div>
+    </div>
+    <div
+      id="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-2" role="tabpanel" aria-labelledby="R-tab-id-bbc18217a9e1b7659b12d7b219645e12-2-tab"
+      data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">   <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;search&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">         <span class="nt">&#34;exclude&#34;</span><span class="p">:</span> <span class="kc">true</span>
+</span></span><span class="line"><span class="cl">      <span class="p">}</span>
+</span></span><span class="line"><span class="cl">   <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span></span></span></code></pre></div>
+      </div>
+    </div>
+  </div>
+</div>
+<p>To exclude many pages at once, use Hugo&rsquo;s <a class="print-url" href="https://gohugo.io/configuration/cascade/" rel="external" target="_self"><code>cascade</code></a> in your project configuration. This example excludes all sections, which makes sense if yours only list their pages.</p>
+<div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
+  <div class="tab-nav">
+    <div class="tab-nav-title" id="R-tabs-title-ce1577ff6982bc43c6f8078ecbcd6419">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-ce1577ff6982bc43c6f8078ecbcd6419">
+      <button
+        role="tab" id="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-0-tab" aria-controls="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-0" aria-selected="true"
+        data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
+        class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
+      >
+        <span class="tab-nav-text">yaml</span>
+      </button>
+      <button
+        role="tab" id="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-1-tab" aria-controls="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-1" aria-selected="false"
+        data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
+        class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
+      >
+        <span class="tab-nav-text">toml</span>
+      </button>
+      <button
+        role="tab" id="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-2-tab" aria-controls="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-2" aria-selected="false"
+        data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
+        class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
+      >
+        <span class="tab-nav-text">json</span>
+      </button>
+    </div>
+  </div>
+  <div class="tab-content-container">
+    <div
+      id="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-0" role="tabpanel" aria-labelledby="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-0-tab"
+      data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
+      class="tab-content tab-panel-style cstyle code active codify">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">cascade</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl">- <span class="nt">params</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">search</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">exclude</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">target</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l">section</span></span></span></code></pre></div>
+      </div>
+    </div>
+    <div
+      id="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-1" role="tabpanel" aria-labelledby="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-1-tab"
+      data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[[</span><span class="nx">cascade</span><span class="p">]]</span>
+</span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">cascade</span><span class="p">.</span><span class="nx">params</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">    <span class="p">[</span><span class="nx">cascade</span><span class="p">.</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">      <span class="nx">exclude</span> <span class="p">=</span> <span class="kc">true</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">cascade</span><span class="p">.</span><span class="nx">target</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">kind</span> <span class="p">=</span> <span class="s1">&#39;section&#39;</span></span></span></code></pre></div>
+      </div>
+    </div>
+    <div
+      id="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-2" role="tabpanel" aria-labelledby="R-tab-id-ce1577ff6982bc43c6f8078ecbcd6419-2-tab"
+      data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">   <span class="nt">&#34;cascade&#34;</span><span class="p">:</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">      <span class="p">{</span>
+</span></span><span class="line"><span class="cl">         <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="nt">&#34;search&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">               <span class="nt">&#34;exclude&#34;</span><span class="p">:</span> <span class="kc">true</span>
+</span></span><span class="line"><span class="cl">            <span class="p">}</span>
+</span></span><span class="line"><span class="cl">         <span class="p">},</span>
+</span></span><span class="line"><span class="cl">         <span class="nt">&#34;target&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="nt">&#34;kind&#34;</span><span class="p">:</span> <span class="s2">&#34;section&#34;</span>
+</span></span><span class="line"><span class="cl">         <span class="p">}</span>
+</span></span><span class="line"><span class="cl">      <span class="p">}</span>
+</span></span><span class="line"><span class="cl">   <span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span></span></span></code></pre></div>
+      </div>
+    </div>
+  </div>
+</div>
+<p>A page setting <code>search.exclude</code> to <code>false</code> in its own front matter stays in the search results.</p>
+<p>If you use your <a href="/hugo-theme-relearn/configuration/sidebar/search/index.html#customizing-the-search-index-generation">own template for the search index</a>, it has to leave out the pages itself.</p>
+<h3 id="with-hugos-search">With Hugo&rsquo;s Search<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h3>
+<p>The <a href="/hugo-theme-relearn/configuration/sidebar/search/index.html#hugo"><code>hugo</code> adapter</a> ignores <code>search.exclude</code>. Set <a class="print-url" href="https://gohugo.io/configuration/search/#page-matchers" rel="external" target="_self">Hugo&rsquo;s own filters</a> in your project configuration instead. This example excludes a single page and all sections.</p>
+<div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
+  <div class="tab-nav">
+    <div class="tab-nav-title" id="R-tabs-title-455607edcb8f3fd823759200b194d438">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-455607edcb8f3fd823759200b194d438">
+      <button
+        role="tab" id="R-tab-id-455607edcb8f3fd823759200b194d438-0-tab" aria-controls="R-tab-id-455607edcb8f3fd823759200b194d438-0" aria-selected="true"
+        data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
+        class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
+      >
+        <span class="tab-nav-text">yaml</span>
+      </button>
+      <button
+        role="tab" id="R-tab-id-455607edcb8f3fd823759200b194d438-1-tab" aria-controls="R-tab-id-455607edcb8f3fd823759200b194d438-1" aria-selected="false"
+        data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
+        class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
+      >
+        <span class="tab-nav-text">toml</span>
+      </button>
+      <button
+        role="tab" id="R-tab-id-455607edcb8f3fd823759200b194d438-2-tab" aria-controls="R-tab-id-455607edcb8f3fd823759200b194d438-2" aria-selected="false"
+        data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
+        class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
+      >
+        <span class="tab-nav-text">json</span>
+      </button>
+    </div>
+  </div>
+  <div class="tab-content-container">
+    <div
+      id="R-tab-id-455607edcb8f3fd823759200b194d438-0" role="tabpanel" aria-labelledby="R-tab-id-455607edcb8f3fd823759200b194d438-0-tab"
+      data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
+      class="tab-content tab-panel-style cstyle code active codify">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">search</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">excludes</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span>- <span class="nt">path</span><span class="p">:</span><span class="w"> </span><span class="l">/my-page</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span>- <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l">section</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span>- <span class="nt">path</span><span class="p">:</span><span class="w"> </span><span class="l">/_relearn**</span></span></span></code></pre></div>
+      </div>
+    </div>
+    <div
+      id="R-tab-id-455607edcb8f3fd823759200b194d438-1" role="tabpanel" aria-labelledby="R-tab-id-455607edcb8f3fd823759200b194d438-1-tab"
+      data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">search</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="p">[[</span><span class="nx">search</span><span class="p">.</span><span class="nx">excludes</span><span class="p">]]</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">path</span> <span class="p">=</span> <span class="s1">&#39;/my-page&#39;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">  <span class="p">[[</span><span class="nx">search</span><span class="p">.</span><span class="nx">excludes</span><span class="p">]]</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">kind</span> <span class="p">=</span> <span class="s1">&#39;section&#39;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">  <span class="p">[[</span><span class="nx">search</span><span class="p">.</span><span class="nx">excludes</span><span class="p">]]</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">path</span> <span class="p">=</span> <span class="s1">&#39;/_relearn**&#39;</span></span></span></code></pre></div>
+      </div>
+    </div>
+    <div
+      id="R-tab-id-455607edcb8f3fd823759200b194d438-2" role="tabpanel" aria-labelledby="R-tab-id-455607edcb8f3fd823759200b194d438-2-tab"
+      data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
+      <div class="tab-content-text">
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">   <span class="nt">&#34;search&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;excludes&#34;</span><span class="p">:</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">         <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="nt">&#34;path&#34;</span><span class="p">:</span> <span class="s2">&#34;/my-page&#34;</span>
+</span></span><span class="line"><span class="cl">         <span class="p">},</span>
+</span></span><span class="line"><span class="cl">         <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="nt">&#34;kind&#34;</span><span class="p">:</span> <span class="s2">&#34;section&#34;</span>
+</span></span><span class="line"><span class="cl">         <span class="p">},</span>
+</span></span><span class="line"><span class="cl">         <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="nt">&#34;path&#34;</span><span class="p">:</span> <span class="s2">&#34;/_relearn**&#34;</span>
+</span></span><span class="line"><span class="cl">         <span class="p">}</span>
+</span></span><span class="line"><span class="cl">      <span class="p">]</span>
+</span></span><span class="line"><span class="cl">   <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span></span></span></code></pre></div>
+      </div>
+    </div>
+  </div>
+</div>
+<p>Your filters replace the theme&rsquo;s, so keep the last one. It leaves out the theme&rsquo;s own pages, like the search page.</p>
+<h2 id="publishing-the-search-index-as-json">Publishing the Search Index as JSON<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h2>
+<p><span class="badge cstyle cyan badge-with-title"><span class="badge-title"><i class="fa-fw fas fa-gears" aria-hidden="true"></i></span><span class="badge-content">Option</span></span> The search popup loads its index as a script, so your site&rsquo;s search keeps working when it is opened from the file system. If other tools want to read your index, like an MCP server, set <code>search.index.json</code> to <code>true</code> to additionally write the same data as a plain JSON file.</p>
+<div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
+  <div class="tab-nav">
+    <div class="tab-nav-title" id="R-tabs-title-b41dcdb8c43e5d700e8e2b5858762061">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-b41dcdb8c43e5d700e8e2b5858762061">
+      <button
+        role="tab" id="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-0-tab" aria-controls="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-0" aria-selected="true"
+        data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
+        class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
+      >
+        <span class="tab-nav-text">yaml</span>
+      </button>
+      <button
+        role="tab" id="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-1-tab" aria-controls="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-1" aria-selected="false"
+        data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
+        class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
+      >
+        <span class="tab-nav-text">toml</span>
+      </button>
+      <button
+        role="tab" id="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-2-tab" aria-controls="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-2" aria-selected="false"
+        data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
+        class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
+      >
+        <span class="tab-nav-text">json</span>
+      </button>
+    </div>
+  </div>
+  <div class="tab-content-container">
+    <div
+      id="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-0" role="tabpanel" aria-labelledby="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-0-tab"
       data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
       class="tab-content tab-panel-style cstyle code active codify">
       <div class="tab-content-text">
@@ -626,9 +903,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-b02c55cf64ab87f3e82d7f61c31c3638" role="tabpanel" aria-labelledby="R-tab-id-b02c55cf64ab87f3e82d7f61c31c3638-tab"
+      id="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-1" role="tabpanel" aria-labelledby="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-1-tab"
       data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">params</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
@@ -637,9 +914,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-4a650893bce63bb1a1bcbdf771fbba1e" role="tabpanel" aria-labelledby="R-tab-id-4a650893bce63bb1a1bcbdf771fbba1e-tab"
+      id="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-2" role="tabpanel" aria-labelledby="R-tab-id-b41dcdb8c43e5d700e8e2b5858762061-2-tab"
       data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">   <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
@@ -659,24 +936,24 @@
 <p><span class="badge cstyle cyan badge-with-title"><span class="badge-title"><i class="fa-fw fas fa-gears" aria-hidden="true"></i></span><span class="badge-content">Option</span></span> You can customize how the search index is generated by specifying a different template:</p>
 <div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
   <div class="tab-nav">
-    <div class="tab-nav-title" id="R-tabs-title-adc5cab3d5c0b5762f5fee16dd34e55c">hugo.</div>
-    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-adc5cab3d5c0b5762f5fee16dd34e55c">
+    <div class="tab-nav-title" id="R-tabs-title-0ba25ef375a1cbfd50d619daeee7edff">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-0ba25ef375a1cbfd50d619daeee7edff">
       <button
-        role="tab" id="R-tab-id-3eea30f4b573ad17b086bf1a3f988105-tab" aria-controls="R-tab-id-3eea30f4b573ad17b086bf1a3f988105" aria-selected="true"
+        role="tab" id="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-0-tab" aria-controls="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-0" aria-selected="true"
         data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
         class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
       >
         <span class="tab-nav-text">yaml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-53ef72f783bb76d6d8e3228aecde3268-tab" aria-controls="R-tab-id-53ef72f783bb76d6d8e3228aecde3268" aria-selected="false"
+        role="tab" id="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-1-tab" aria-controls="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-1" aria-selected="false"
         data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
         <span class="tab-nav-text">toml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-38661f5e3c07a4f545ab343a86464ebc-tab" aria-controls="R-tab-id-38661f5e3c07a4f545ab343a86464ebc" aria-selected="false"
+        role="tab" id="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-2-tab" aria-controls="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-2" aria-selected="false"
         data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
@@ -686,7 +963,7 @@
   </div>
   <div class="tab-content-container">
     <div
-      id="R-tab-id-3eea30f4b573ad17b086bf1a3f988105" role="tabpanel" aria-labelledby="R-tab-id-3eea30f4b573ad17b086bf1a3f988105-tab"
+      id="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-0" role="tabpanel" aria-labelledby="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-0-tab"
       data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
       class="tab-content tab-panel-style cstyle code active codify">
       <div class="tab-content-text">
@@ -697,9 +974,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-53ef72f783bb76d6d8e3228aecde3268" role="tabpanel" aria-labelledby="R-tab-id-53ef72f783bb76d6d8e3228aecde3268-tab"
+      id="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-1" role="tabpanel" aria-labelledby="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-1-tab"
       data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">params</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
@@ -708,9 +985,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-38661f5e3c07a4f545ab343a86464ebc" role="tabpanel" aria-labelledby="R-tab-id-38661f5e3c07a4f545ab343a86464ebc-tab"
+      id="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-2" role="tabpanel" aria-labelledby="R-tab-id-0ba25ef375a1cbfd50d619daeee7edff-2-tab"
       data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">   <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
@@ -728,29 +1005,30 @@
 <p>By default, the theme uses <code>/_relearn_searchindex.json</code> to generate the search index. When you specify a custom value for <code>search.index.template</code>, the theme will look for the template file in your site&rsquo;s <code>assets</code> directory.</p>
 <p>For example, if you set <code>search.index.template</code> to <code>/custom_searchindex.json</code>, you would need to create a file at <code>assets/custom_searchindex.json</code> in your site to define the custom index generation logic.</p>
 <p>The template must return the index as JSON. The theme uses it for the search popup as well as for the <a href="/hugo-theme-relearn/configuration/sidebar/search/index.html#publishing-the-search-index-as-json">JSON file</a>, so all search adapters get the same data.</p>
+<p>For results that jump to the best matching section of a page, the template has to write the <code>sections</code> of each page into the index, each with the <code>id</code> and <code>title</code> of its heading and its <code>start</code>, the number of characters in front of it in <code>content</code>. Without them, results lead to the top of the page.</p>
 <p>This advanced option is useful if you need to modify how content is indexed or change the structure of the search index to work with custom search implementations.</p>
 <h2 id="customizing-the-search-page-layout">Customizing the Search Page Layout<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h2>
 <p><span class="badge cstyle cyan badge-with-title"><span class="badge-title"><i class="fa-fw fas fa-gears" aria-hidden="true"></i></span><span class="badge-content">Option</span></span> You can customize the appearance of the dedicated search page by changing its content view:</p>
 <div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
   <div class="tab-nav">
-    <div class="tab-nav-title" id="R-tabs-title-a18f9b4ff8fdcbfb9bebf1f7c39843e2">hugo.</div>
-    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-a18f9b4ff8fdcbfb9bebf1f7c39843e2">
+    <div class="tab-nav-title" id="R-tabs-title-24e2ec7984d4e31e48aeb7aa369d8bc1">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-24e2ec7984d4e31e48aeb7aa369d8bc1">
       <button
-        role="tab" id="R-tab-id-75939832373e73bac3a02ec8f27a4d2f-tab" aria-controls="R-tab-id-75939832373e73bac3a02ec8f27a4d2f" aria-selected="true"
+        role="tab" id="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-0-tab" aria-controls="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-0" aria-selected="true"
         data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
         class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
       >
         <span class="tab-nav-text">yaml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-ed1e98dcaa977f71a089f0a1eff38dbf-tab" aria-controls="R-tab-id-ed1e98dcaa977f71a089f0a1eff38dbf" aria-selected="false"
+        role="tab" id="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-1-tab" aria-controls="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-1" aria-selected="false"
         data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
         <span class="tab-nav-text">toml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-94194b5fc2b10a0b595c3cb727ec3d29-tab" aria-controls="R-tab-id-94194b5fc2b10a0b595c3cb727ec3d29" aria-selected="false"
+        role="tab" id="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-2-tab" aria-controls="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-2" aria-selected="false"
         data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
@@ -760,7 +1038,7 @@
   </div>
   <div class="tab-content-container">
     <div
-      id="R-tab-id-75939832373e73bac3a02ec8f27a4d2f" role="tabpanel" aria-labelledby="R-tab-id-75939832373e73bac3a02ec8f27a4d2f-tab"
+      id="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-0" role="tabpanel" aria-labelledby="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-0-tab"
       data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
       class="tab-content tab-panel-style cstyle code active codify">
       <div class="tab-content-text">
@@ -771,9 +1049,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-ed1e98dcaa977f71a089f0a1eff38dbf" role="tabpanel" aria-labelledby="R-tab-id-ed1e98dcaa977f71a089f0a1eff38dbf-tab"
+      id="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-1" role="tabpanel" aria-labelledby="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-1-tab"
       data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">params</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
@@ -782,9 +1060,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-94194b5fc2b10a0b595c3cb727ec3d29" role="tabpanel" aria-labelledby="R-tab-id-94194b5fc2b10a0b595c3cb727ec3d29-tab"
+      id="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-2" role="tabpanel" aria-labelledby="R-tab-id-24e2ec7984d4e31e48aeb7aa369d8bc1-2-tab"
       data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">   <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
@@ -799,7 +1077,7 @@
     </div>
   </div>
 </div>
-<p>By default, the theme uses <code>_relearn_searchpage</code> as the search content view. When you set <code>search.page.type</code> to a custom value <code>[YOUR-VIEWNAME]</code>, Hugo will look for a template file at <code>layouts/[YOUR-VIEWNAME]/article.html</code>.</p>
+<p>By default, the theme uses <code>_relearn/searchpage</code> as the search content view. When you set <code>search.page.type</code> to a custom value <code>[YOUR-VIEWNAME]</code>, Hugo will look for a template file at <code>layouts/[YOUR-VIEWNAME]/article.html</code>.</p>
 <p>For example, if you set <code>search.page.type</code> to <code>custom_search_layout</code>, you would need to create a file at <code>layouts/custom_search_layout/article.html</code> in your site to define the custom layout.</p>
 <p>This allows you to maintain the search functionality while adapting its appearance to match your specific design requirements.</p>
 <h2 id="printing-the-search-results">Printing the Search Results<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h2>
@@ -808,24 +1086,24 @@
 <p>To never offer printing the search results:</p>
 <div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
   <div class="tab-nav">
-    <div class="tab-nav-title" id="R-tabs-title-269b29b8fee3ed493ad9b28e60f29d9a">hugo.</div>
-    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-269b29b8fee3ed493ad9b28e60f29d9a">
+    <div class="tab-nav-title" id="R-tabs-title-856e3cf9bcc1adbf6948c4fa505d4671">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-856e3cf9bcc1adbf6948c4fa505d4671">
       <button
-        role="tab" id="R-tab-id-2a757bc2c4959cdc0cf770b9670bd848-tab" aria-controls="R-tab-id-2a757bc2c4959cdc0cf770b9670bd848" aria-selected="true"
+        role="tab" id="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-0-tab" aria-controls="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-0" aria-selected="true"
         data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
         class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
       >
         <span class="tab-nav-text">yaml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-6955d159db20cb466947d87accf8adde-tab" aria-controls="R-tab-id-6955d159db20cb466947d87accf8adde" aria-selected="false"
+        role="tab" id="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-1-tab" aria-controls="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-1" aria-selected="false"
         data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
         <span class="tab-nav-text">toml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-9267a755c502958bfe39454606215b3f-tab" aria-controls="R-tab-id-9267a755c502958bfe39454606215b3f" aria-selected="false"
+        role="tab" id="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-2-tab" aria-controls="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-2" aria-selected="false"
         data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
@@ -835,7 +1113,7 @@
   </div>
   <div class="tab-content-container">
     <div
-      id="R-tab-id-2a757bc2c4959cdc0cf770b9670bd848" role="tabpanel" aria-labelledby="R-tab-id-2a757bc2c4959cdc0cf770b9670bd848-tab"
+      id="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-0" role="tabpanel" aria-labelledby="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-0-tab"
       data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
       class="tab-content tab-panel-style cstyle code active codify">
       <div class="tab-content-text">
@@ -847,9 +1125,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-6955d159db20cb466947d87accf8adde" role="tabpanel" aria-labelledby="R-tab-id-6955d159db20cb466947d87accf8adde-tab"
+      id="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-1" role="tabpanel" aria-labelledby="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-1-tab"
       data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">params</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
@@ -858,9 +1136,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-9267a755c502958bfe39454606215b3f" role="tabpanel" aria-labelledby="R-tab-id-9267a755c502958bfe39454606215b3f-tab"
+      id="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-2" role="tabpanel" aria-labelledby="R-tab-id-856e3cf9bcc1adbf6948c4fa505d4671-2-tab"
       data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">   <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
@@ -880,24 +1158,24 @@
 <p>To always offer it:</p>
 <div class="tab-panel" data-tab-group="R-tabs-c9edc9b3721ed1719443e64b6ad9a1a9">
   <div class="tab-nav">
-    <div class="tab-nav-title" id="R-tabs-title-deaa5336862fe0028cca45cc22c13a33">hugo.</div>
-    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-deaa5336862fe0028cca45cc22c13a33">
+    <div class="tab-nav-title" id="R-tabs-title-efcb4ab62382c3409b41eba1eb689fab">hugo.</div>
+    <div class="tab-nav-list" role="tablist" aria-labelledby="R-tabs-title-efcb4ab62382c3409b41eba1eb689fab">
       <button
-        role="tab" id="R-tab-id-9872571b98ced93bb713ff7e43e02ce0-tab" aria-controls="R-tab-id-9872571b98ced93bb713ff7e43e02ce0" aria-selected="true"
+        role="tab" id="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-0-tab" aria-controls="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-0" aria-selected="true"
         data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
         class="tab-nav-button tab-panel-style cstyle code active" tabindex="0"
       >
         <span class="tab-nav-text">yaml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-82893e19f5eff3a47f2f60a2d3fadffc-tab" aria-controls="R-tab-id-82893e19f5eff3a47f2f60a2d3fadffc" aria-selected="false"
+        role="tab" id="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-1-tab" aria-controls="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-1" aria-selected="false"
         data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
         <span class="tab-nav-text">toml</span>
       </button>
       <button
-        role="tab" id="R-tab-id-2882144274943b4579777c463d131f3d-tab" aria-controls="R-tab-id-2882144274943b4579777c463d131f3d" aria-selected="false"
+        role="tab" id="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-2-tab" aria-controls="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-2" aria-selected="false"
         data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
         class="tab-nav-button tab-panel-style cstyle code" tabindex="-1"
       >
@@ -907,7 +1185,7 @@
   </div>
   <div class="tab-content-container">
     <div
-      id="R-tab-id-9872571b98ced93bb713ff7e43e02ce0" role="tabpanel" aria-labelledby="R-tab-id-9872571b98ced93bb713ff7e43e02ce0-tab"
+      id="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-0" role="tabpanel" aria-labelledby="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-0-tab"
       data-tab-item="R-tab-6eedc03a68a69933c763e674f2d7c42f"
       class="tab-content tab-panel-style cstyle code active codify">
       <div class="tab-content-text">
@@ -920,9 +1198,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-82893e19f5eff3a47f2f60a2d3fadffc" role="tabpanel" aria-labelledby="R-tab-id-82893e19f5eff3a47f2f60a2d3fadffc-tab"
+      id="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-1" role="tabpanel" aria-labelledby="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-1-tab"
       data-tab-item="R-tab-ec18ad9a83c312380533fa93ac6fc61c"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">params</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="nx">params</span><span class="p">.</span><span class="nx">search</span><span class="p">]</span>
@@ -931,9 +1209,9 @@
       </div>
     </div>
     <div
-      id="R-tab-id-2882144274943b4579777c463d131f3d" role="tabpanel" aria-labelledby="R-tab-id-2882144274943b4579777c463d131f3d-tab"
+      id="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-2" role="tabpanel" aria-labelledby="R-tab-id-efcb4ab62382c3409b41eba1eb689fab-2-tab"
       data-tab-item="R-tab-466deec76ecdf5fca6d38571f6324d54"
-      class="tab-content tab-panel-style cstyle code codify">
+      class="tab-content tab-panel-style cstyle code codify" hidden="until-found">
       <div class="tab-content-text">
 <div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">   <span class="nt">&#34;params&#34;</span><span class="p">:</span> <span class="p">{</span>
@@ -953,8 +1231,8 @@
 </div>
 
 
-<div role="note" aria-labelledby="R-box-label-541b1128fbca60ba4d688b23d482d9ed" class="box cstyle callout note">
-  <div id="R-box-label-541b1128fbca60ba4d688b23d482d9ed" class="box-label">
+<div role="note" aria-labelledby="R-box-label-ee93d9eeb855e85526ca7df4e4139d06" class="box cstyle callout note">
+  <div id="R-box-label-ee93d9eeb855e85526ca7df4e4139d06" class="box-label">
     <i class="fa-fw fas fa-exclamation-circle" aria-hidden="true"></i> 
     Note
   </div>
@@ -1013,7 +1291,7 @@
         </div>
       </main>
     </div>
-    <script src="/hugo-theme-relearn/js/theme.min.2eec48f2ff523780868b3b7ce34d3f0ad9f5da54e51c59e7cb22018db43de202.js" defer></script>
-    <div id="toast-container" role="status" aria-live="polite" aria-atomic="false"></div>
+    <script src="/hugo-theme-relearn/js/theme-defer.42d0f31ce1be0617e92319269cb8a5c5.min.83f1a64b05d92549954257fe480397fce5b5d1cc82fe93014b612f203b7dbebf.js" data-disable-inline-copy-to-clipboard data-enable-block-code-wrap data-language-name="en" id="R-theme-page-config" defer></script>
+    <div id="toast-container" role="status" aria-live="polite" aria-atomic="false" aria-label="Notifications" popover="manual"></div>
   </body>
 </html>

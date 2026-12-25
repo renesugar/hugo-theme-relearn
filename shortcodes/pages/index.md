@@ -44,7 +44,7 @@ The display renders the pages the query found, group by group if they were group
 | **display**      | `tree`          | How the pages are displayed, [see how the displays differ](#displays).<br><br>- `tree`: a nested, unordered list of normal text<br>- `headings`: a non-nested list of headings depending on the page's level<br>- `sections`: a heading for each page of the first level, a nested, unordered list of normal text for pages below<br>- `list`: a non-nested list of normal text<br>- `cards`: a card for each page, [see below for details](#remarks-for-the-cards-display)<br><br>You can [write your own display](#display-template-parameters). |
 | **headinglevel** | `2`             | The starting heading level. Headings of the `headings` and `sections` displays start one level below if the pages are grouped. |
 | **columns**      | see notes       | The number of columns in full width mode. Accepts values from `1` to `5`. Numbers are reduced when width gets smaller.<br><br>Defaults to `3` on taxonomy and term pages [without `pages` front matter](#front-matter) and for `display=cards`, and to `1` everywhere else. Has no effect for `display=sections`. |
-| **description**  | `false`         | When `true` shows a short text under each page. When no description or summary exists for the page, the first 70 words of the content is taken - [read more info about summaries on gohugo.io](https://gohugo.io/content/summaries/). |
+| **description**  | `false`         | When `true` shows a short text under each page. When no description or summary exists for the page, the beginning of the content is taken, as long as set by Hugo's `summaryLength` - [read more info about summaries on gohugo.io](https://gohugo.io/content/summaries/). |
 | **breadcrumb**   | see notes       | When `true` shows the breadcrumb under each page.<br><br>Defaults to `true` on term pages unless the `disableTermBreadcrumbs` {{% badge style="option" %}}Option{{% /badge %}} is set, and to `false` everywhere else. |
 | **image**        | `true`          | For `display=cards` decides whether to put an image on the card. |
 | **cardtemplate** | `default`       | For `display=cards` the template to be used to display a card, [see below for details](#own-card-templates). |
@@ -97,7 +97,7 @@ Everything after a function's name is its argument. An argument is either a numb
 | `path`                                        | the logical path |
 | `section`                                     | the top-level section |
 | `date`, `lastmod`, `publishdate`, `expirydate`| the respective date; a date that is not set has no value |
-| `params.<name>`                               | a value of the page's front matter `params`; use dots to reach deeper, like `params.author.name`; a list or a map has no value |
+| `params.<name>`                               | a value of the page's front matter `params`; use dots to reach deeper, like `params.author.name`; a list or a map has no value unless `nth` or `key` reaches into it |
 
 ### Functions
 
@@ -105,6 +105,8 @@ A text argument is shown with its delimiters, like `'<layout>'`, a number argume
 
 | Name                   | Result |
 |------------------------|--------|
+| `nth <n>`              | the n-th element of a list, counting from 1, like `params.locations \| nth 1` for the first location |
+| `key '<name>'`         | the value of a key in a map, like `params.locations \| nth 1 \| key 'city'` for the city of the first location; the key is matched as written in a map taken from a list by `nth`, and ignoring case otherwise |
 | `upper`                | the text in upper case |
 | `lower`                | the text in lower case |
 | `trim`                 | the text without leading and trailing whitespace |
@@ -141,7 +143,7 @@ The displays differ in how they show a page's level below the listed page. With 
 
 ### Display Template Parameters
 
-A display is a partial in `layouts/partials/pages`, called once for each group. If you place a file `layouts/partials/pages/mine.html` into your site, you can use it with `display=mine`. The group heading is written by the shortcode, not by your display.
+A display is a partial in `layouts/_partials/pages`, called once for each group. If you place a file `layouts/_partials/pages/mine.html` into your site, you can use it with `display=mine`. The group heading is written by the shortcode, not by your display.
 
 The partial is called with the following parameters:
 
@@ -296,6 +298,31 @@ The pages grouped by a front matter parameter, the best ones first. The demo pag
   orderby: "params.priority desc, title"
   headinglevel: "4"
   columns: "2"
+{{% /multishortcode %}}
+
+### Main Growers
+
+The pages grouped by the country growing the most of their fruit. The front matter lists the growers of each fruit, the largest first, each with its `country` and `continent`:
+
+````yaml
+params:
+  growers:
+  - continent: Asia
+    country: China
+  - continent: North America
+    country: United States
+````
+
+`nth 1` takes the first grower of the list and `key 'country'` its country. With `key 'continent'` instead, the pages would be grouped by continent.
+
+{{% multishortcode name="pages" %}}
+- pageref: "fruits"
+  levels: "999"
+  kind: "leaf"
+  flatten: "true"
+  groupby: "params.growers | nth 1 | key 'country'"
+  orderby: "linktitle"
+  headinglevel: "4"
 {{% /multishortcode %}}
 
 ### Related Pages

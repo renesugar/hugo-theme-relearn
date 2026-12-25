@@ -24,6 +24,8 @@ The parts run cheapest first and stop at the first failure, so a stale declarati
 
 The checks are `tests/checks.js` and cover what the build layer cannot see: the runner's own configuration handling, the [dependency declaration](development/maintaining#sbom) - that it matches the vendored tree, and that every shipped component carries a license - and the properties the [SBOM](configuration/publishing/sbom) promises its readers, that it renders identically twice and that its serial number is recomputable from the document and moves with the contents. The SBOM comparison is `npm run sbom`, a narrower question: whether the committed `sbom.cdx.json` is still what that declaration renders.
 
+The search checks are `tests/search.js` and run the search of a built site on terms readers type: in each supported language, with typos, and on this documentation, where the page asked for has to be among the first results. The cases only compare the files of the search, so a change to its ranking would pass them unnoticed. They cover the `lunr` adapter, and the parts `orama` shares with it.
+
 Each part also runs alone, and those with something to write back do it under an `:update` name:
 
 | Command | Runs |
@@ -35,6 +37,7 @@ Each part also runs alone, and those with something to write back do it under an
 | `npm run checks` | the runner checks |
 | `npm run sbom` | the SBOM comparison |
 | `npm run sbom:update` | the SBOM comparison, rewriting `sbom.cdx.json` |
+| `npm run search` | the search checks |
 | `npm run golden` | the cases |
 | `npm run golden:update` | the cases, rewriting the expected output |
 
@@ -136,6 +139,8 @@ Every result is checked in layers, and the one that fails tells you what kind of
 | Content | every file is what was stored, byte for byte bar line endings and the checkout path | either a regression, or a change you meant to make |
 
 Layers are cumulative, and a case declares how deep to go with `layer`. It defaults to `content`, so a case opts down rather than up and always says why - the theme's own sites stop at the file set, because a content baseline over 2000 files would churn on every prose edit and be read by nobody.
+
+Vendored third-party files are stored as built, but compared without their bytes. Each keeps its place in the file set, its content counts as equal whatever it is, and the hashes Hugo derives from it count as equal too - in its file name under asset busting, and wherever another file names it, as in an `integrity` attribute. Their bytes are pinned by the [SBOM](development/maintaining#sbom) instead, so updating a vendored component fails no baseline unless it changes what the theme makes of it. The next update of the baselines brings its new bytes along.
 
 A pinned older Hugo reduces every case to the build layer, since Hugo legitimately changes what it emits between releases and a baseline holds for the version that produced it. The run says when that happened, so a build check never reads as a content check.
 

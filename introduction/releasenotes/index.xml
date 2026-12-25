@@ -8,6 +8,13 @@
     <language>en</language>
     <atom:link href="https://renesugar.github.io/hugo-theme-relearn/introduction/releasenotes/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Version 9</title>
+      <link>https://renesugar.github.io/hugo-theme-relearn/introduction/releasenotes/9/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://renesugar.github.io/hugo-theme-relearn/introduction/releasenotes/9/index.html</guid>
+      <description>9.7.0 (2026-12-22) Change Change If your site has its own assets/css/format-print-variables.css to change the print variables, mark the values to keep on paper !important in your print variant instead. The file still works but issues a deprecation warning.&#xA;Change If your site has its own assets/css/format-html.css or assets/css/format-print.css, move their rules into assets/css/custom.css, limited to an output format by @media print or :root[data-r-output-format=&#34;print&#34;]. Both files still work but issue a deprecation warning.&#xA;Change If you’ve set search.adapter.identifier to orama-esm, set it to orama instead, which does the same. The orama-esm adapter still works but issues a deprecation warning.&#xA;Change If your own variant sets --CODE-theme to neon, set it to unicorn-dark instead. To keep the old colors, copy assets/css/chroma-neon.css from the theme into your site’s assets/css directory under a different name, like chroma-my-neon.css, and use that name in --CODE-theme. The neon stylesheet still works but issues a deprecation warning.</description>
+    </item>
+    <item>
       <title>Version 8</title>
       <link>https://renesugar.github.io/hugo-theme-relearn/introduction/releasenotes/8/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>

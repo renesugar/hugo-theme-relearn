@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://renesugar.github.io/hugo-theme-relearn/introduction/releasenotes/9/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/introduction/releasenotes/9/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/introduction/releasenotes/9/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/introduction/releasenotes/9/index.html" />
+  </url>
+  <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/introduction/changelog/8/index.html</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/introduction/changelog/8/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/introduction/changelog/8/index.html" />
@@ -247,6 +253,12 @@
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/authoring/index.html" />
   </url>
   <url>
+    <loc>https://renesugar.github.io/hugo-theme-relearn/configuration/branding/variants/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/configuration/branding/variants/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/configuration/branding/variants/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/configuration/branding/variants/index.html" />
+  </url>
+  <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/configuration/publishing/storedinformation/index.html</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/configuration/publishing/storedinformation/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/configuration/publishing/storedinformation/index.html" />
@@ -275,12 +287,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/authoring/meta/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/authoring/meta/index.html" />
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/authoring/meta/index.html" />
-  </url>
-  <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/configuration/branding/modules/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/configuration/branding/modules/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/configuration/branding/modules/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/configuration/branding/modules/index.html" />
   </url>
   <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/configuration/content/meta/index.html</loc>
@@ -350,16 +356,16 @@
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/configuration/sitemanagement/meta/index.html" />
   </url>
   <url>
+    <loc>https://renesugar.github.io/hugo-theme-relearn/configuration/branding/modules/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/configuration/branding/modules/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/configuration/branding/modules/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/configuration/branding/modules/index.html" />
+  </url>
+  <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/configuration/publishing/stableoutput/index.html</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/configuration/publishing/stableoutput/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/configuration/publishing/stableoutput/index.html" />
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/configuration/publishing/stableoutput/index.html" />
-  </url>
-  <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/configuration/branding/generator/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/configuration/branding/generator/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/configuration/branding/generator/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/configuration/branding/generator/index.html" />
   </url>
   <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/authoring/frontmatter/topbar/index.html</loc>
@@ -416,6 +422,12 @@
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/configuration/publishing/sbom/index.html" />
   </url>
   <url>
+    <loc>https://renesugar.github.io/hugo-theme-relearn/configuration/branding/generator/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/configuration/branding/generator/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/configuration/branding/generator/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/configuration/branding/generator/index.html" />
+  </url>
+  <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/configuration/customization/topbar/index.html</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/configuration/customization/topbar/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/configuration/customization/topbar/index.html" />
@@ -462,12 +474,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/configuration/customization/outputformats/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/configuration/customization/outputformats/index.html" />
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/configuration/customization/outputformats/index.html" />
-  </url>
-  <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/configuration/publishing/frontmattercms/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/configuration/publishing/frontmattercms/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/configuration/publishing/frontmattercms/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/configuration/publishing/frontmattercms/index.html" />
   </url>
   <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/configuration/publishing/shortcuts/index.html</loc>
@@ -612,12 +618,6 @@
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/shortcodes/cards/index.html" />
   </url>
   <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/tags/children/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/tags/children/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/tags/children/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/tags/children/index.html" />
-  </url>
-  <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/frontmatter/collapsiblemenu/index.html</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/collapsiblemenu/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/collapsiblemenu/index.html" />
@@ -756,12 +756,6 @@
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/disableprintbutton/index.html" />
   </url>
   <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/options/disablerandomids/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/disablerandomids/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/disablerandomids/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/disablerandomids/index.html" />
-  </url>
-  <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/options/disablerootbreadcrumb/index.html</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/disablerootbreadcrumb/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/disablerootbreadcrumb/index.html" />
@@ -846,16 +840,10 @@
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/enablesubresourceintegrity/index.html" />
   </url>
   <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/frontmatter/externallinktarget/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/externallinktarget/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/externallinktarget/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/frontmatter/externallinktarget/index.html" />
-  </url>
-  <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/options/externallinktarget/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/externallinktarget/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/externallinktarget/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/externallinktarget/index.html" />
+    <loc>https://renesugar.github.io/hugo-theme-relearn/options/forcedefaultthemevariant/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/forcedefaultthemevariant/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/forcedefaultthemevariant/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/forcedefaultthemevariant/index.html" />
   </url>
   <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/frontmatter/headingpost/index.html</loc>
@@ -990,10 +978,16 @@
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/link.errorlevel/index.html" />
   </url>
   <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/options/link.underline/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/link.underline/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/link.underline/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/link.underline/index.html" />
+    <loc>https://renesugar.github.io/hugo-theme-relearn/frontmatter/link.externaltarget/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/link.externaltarget/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/link.externaltarget/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/frontmatter/link.externaltarget/index.html" />
+  </url>
+  <url>
+    <loc>https://renesugar.github.io/hugo-theme-relearn/options/link.externaltarget/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/link.externaltarget/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/link.externaltarget/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/link.externaltarget/index.html" />
   </url>
   <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/frontmatter/linkeffects/index.html</loc>
@@ -1110,28 +1104,28 @@
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaid.force/index.html" />
   </url>
   <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaidinitialize/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaidinitialize/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaidinitialize/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/frontmatter/mermaidinitialize/index.html" />
+    <loc>https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaid.initialize/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaid.initialize/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaid.initialize/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/frontmatter/mermaid.initialize/index.html" />
   </url>
   <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/options/mermaidinitialize/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/mermaidinitialize/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/mermaidinitialize/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaidinitialize/index.html" />
+    <loc>https://renesugar.github.io/hugo-theme-relearn/options/mermaid.initialize/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/mermaid.initialize/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/mermaid.initialize/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaid.initialize/index.html" />
   </url>
   <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaidzoom/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaidzoom/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaidzoom/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/frontmatter/mermaidzoom/index.html" />
+    <loc>https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaid.zoom/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaid.zoom/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/mermaid.zoom/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/frontmatter/mermaid.zoom/index.html" />
   </url>
   <url>
-    <loc>https://renesugar.github.io/hugo-theme-relearn/options/mermaidzoom/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/mermaidzoom/index.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/mermaidzoom/index.html" />
-    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaidzoom/index.html" />
+    <loc>https://renesugar.github.io/hugo-theme-relearn/options/mermaid.zoom/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/mermaid.zoom/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/mermaid.zoom/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaid.zoom/index.html" />
   </url>
   <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/options/minify/index.html</loc>
@@ -1182,6 +1176,12 @@
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/shortcodes/resources/index.html" />
   </url>
   <url>
+    <loc>https://renesugar.github.io/hugo-theme-relearn/options/search.adapter.identifier/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/search.adapter.identifier/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/search.adapter.identifier/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/search.adapter.identifier/index.html" />
+  </url>
+  <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/options/search.adapter.params.additionalcontentlanguage/index.html</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/search.adapter.params.additionalcontentlanguage/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/search.adapter.params.additionalcontentlanguage/index.html" />
@@ -1194,6 +1194,12 @@
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/search.disable/index.html" />
   </url>
   <url>
+    <loc>https://renesugar.github.io/hugo-theme-relearn/frontmatter/search.exclude/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/search.exclude/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/frontmatter/search.exclude/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/frontmatter/search.exclude/index.html" />
+  </url>
+  <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/options/search.index.disable/index.html</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/search.index.disable/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/search.index.disable/index.html" />
@@ -1201,6 +1207,15 @@
   </url>
   <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/options/search.index.json/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/search.index.json/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/search.index.json/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/search.index.json/index.html" />
+  </url>
+  <url>
+    <loc>https://renesugar.github.io/hugo-theme-relearn/options/search.index.template/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/search.index.template/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/search.index.template/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/search.index.template/index.html" />
   </url>
   <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/options/search.index.url/index.html</loc>
@@ -1219,6 +1234,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/search.page.outputs/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/search.page.outputs/index.html" />
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/search.page.outputs/index.html" />
+  </url>
+  <url>
+    <loc>https://renesugar.github.io/hugo-theme-relearn/options/search.page.type/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/search.page.type/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/search.page.type/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/search.page.type/index.html" />
   </url>
   <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/options/search.page.url/index.html</loc>
@@ -1303,6 +1324,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/themevariant/index.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/themevariant/index.html" />
     <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/themevariant/index.html" />
+  </url>
+  <url>
+    <loc>https://renesugar.github.io/hugo-theme-relearn/options/themevariantauto/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renesugar.github.io/hugo-theme-relearn/options/themevariantauto/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://renesugar.github.io/hugo-theme-relearn/options/themevariantauto/index.html" />
+    <xhtml:link rel="alternate" hreflang="art-x-pir" href="https://renesugar.github.io/hugo-theme-relearn/pir/options/themevariantauto/index.html" />
   </url>
   <url>
     <loc>https://renesugar.github.io/hugo-theme-relearn/options/themevariantprint/index.html</loc>

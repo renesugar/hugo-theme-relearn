@@ -163,13 +163,6 @@
       <description></description>
     </item>
     <item>
-      <title>Option :: DisableRandomIds</title>
-      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/disablerandomids/index.html</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/disablerandomids/index.html</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Option :: DisableRootBreadcrumb</title>
       <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/disablerootbreadcrumb/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -247,10 +240,10 @@
       <description></description>
     </item>
     <item>
-      <title>Option :: ExternalLinkTarget</title>
-      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/externallinktarget/index.html</link>
+      <title>Option :: ForceDefaultThemeVariant</title>
+      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/forcedefaultthemevariant/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/externallinktarget/index.html</guid>
+      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/forcedefaultthemevariant/index.html</guid>
       <description></description>
     </item>
     <item>
@@ -317,10 +310,10 @@
       <description></description>
     </item>
     <item>
-      <title>Option :: Link.underline</title>
-      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/link.underline/index.html</link>
+      <title>Option :: Link.externalTarget</title>
+      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/link.externaltarget/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/link.underline/index.html</guid>
+      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/link.externaltarget/index.html</guid>
       <description></description>
     </item>
     <item>
@@ -373,17 +366,17 @@
       <description></description>
     </item>
     <item>
-      <title>Option :: MermaidInitialize</title>
-      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaidinitialize/index.html</link>
+      <title>Option :: Mermaid.initialize</title>
+      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaid.initialize/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaidinitialize/index.html</guid>
+      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaid.initialize/index.html</guid>
       <description></description>
     </item>
     <item>
-      <title>Option :: MermaidZoom</title>
-      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaidzoom/index.html</link>
+      <title>Option :: Mermaid.zoom</title>
+      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaid.zoom/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaidzoom/index.html</guid>
+      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/mermaid.zoom/index.html</guid>
       <description></description>
     </item>
     <item>
@@ -415,6 +408,13 @@
       <description></description>
     </item>
     <item>
+      <title>Option :: Search.adapter.identifier</title>
+      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.adapter.identifier/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.adapter.identifier/index.html</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Option :: Search.adapter.params.additionalContentLanguage</title>
       <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.adapter.params.additionalcontentlanguage/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -436,6 +436,20 @@
       <description></description>
     </item>
     <item>
+      <title>Option :: Search.index.json</title>
+      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.index.json/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.index.json/index.html</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Option :: Search.index.template</title>
+      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.index.template/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.index.template/index.html</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Option :: Search.index.URL</title>
       <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.index.url/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -454,6 +468,13 @@
       <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.page.outputs/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.page.outputs/index.html</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Option :: Search.page.type</title>
+      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.page.type/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/search.page.type/index.html</guid>
       <description></description>
     </item>
     <item>
@@ -503,6 +524,13 @@
       <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/themevariant/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/themevariant/index.html</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Option :: ThemeVariantAuto</title>
+      <link>https://renesugar.github.io/hugo-theme-relearn/pir/options/themevariantauto/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://renesugar.github.io/hugo-theme-relearn/pir/options/themevariantauto/index.html</guid>
       <description></description>
     </item>
     <item>

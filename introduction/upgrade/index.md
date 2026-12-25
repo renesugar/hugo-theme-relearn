@@ -20,7 +20,7 @@ In addition, the repository contains floating tags for
 
 - the latest bugfix release of a minor version in the form of `7.2.x`
 - the latest feature release of a major version in the form of `7.x`
-- the latest stable release of the theme in the form of `x`
+- the latest stable release of the theme as `latest`
 
 Choose a tag that best fits your needs.
 
@@ -43,6 +43,14 @@ Say, you are using Relearn 4.0.1 and want to upgrade your project to the latest 
 - etc. until done
 
 This procedure may lead to more work than updating in one single step, but it will be far easier to make adaptions and can be divided into smaller units of work.
+
+Each message of the theme ends with its ID. If you've checked a warning and want to keep your project as it is, add its ID to Hugo's [`ignoreLogs`](https://gohugo.io/configuration/all/#ignorelogs) option to stop it from showing.
+
+{{< multiconfig file=hugo >}}
+ignoreLogs = ['relearn-search-lunr-language']
+{{< /multiconfig >}}
+
+An error names its ID as well, but ignoring it lets a broken build pass.
 
 ## Upgrade the Theme
 
